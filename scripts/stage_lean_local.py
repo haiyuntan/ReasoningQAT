@@ -19,7 +19,7 @@ def stage(destination):
     source = ROOT / 'REALPROVER/dependencies'
     jobs, skipped = [], []
     sources = [(name, source / name) for name in ('lean_test_v4160', 'interactive', 'jixia')]
-    sources.append(('toolchain', Path.home() / '.elan/toolchains/leanprover--lean4---v4.16.0'))
+    sources.append(('toolchain', Path(os.environ['REALPROVER_LEAN_TOOLCHAIN']) if os.environ.get('REALPROVER_LEAN_TOOLCHAIN') else Path.home() / '.elan/toolchains/leanprover--lean4---v4.16.0'))
     for name, base in sources:
         for directory, folders, files in os.walk(base, followlinks=True):
             # Lake checks Git remotes even for `lake env`; retain metadata or it

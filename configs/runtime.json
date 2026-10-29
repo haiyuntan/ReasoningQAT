@@ -2,7 +2,7 @@
   "python": {
     "train": "env/train/bin/python",
     "gptq": "env/gptq/bin/python",
-    "eval": "/HOME/sysu_qling/sysu_qling_3/HDD_POOL/anaconda3/envs/PROVER/bin/python"
+    "eval": "env/prover/bin/python"
   },
   "seed": 2,
   "attention": "eager",

@@ -20,7 +20,7 @@ def main():
     deps = ROOT / 'REALPROVER/dependencies'
     if not args.skip_download:
         subprocess.run([sys.executable, str(RESEARCH / 'scripts/restore_lean_sources.py')], check=True)
-    toolchain = Path.home() / '.elan/toolchains/leanprover-lean-v4.16.0/bin'
+    toolchain = Path(os.environ['REALPROVER_LEAN_TOOLCHAIN']) / 'bin' if os.environ.get('REALPROVER_LEAN_TOOLCHAIN') else Path.home() / '.elan/toolchains/leanprover-lean-v4.16.0/bin'
     env = dict(os.environ, PATH=str(toolchain) + os.pathsep + os.environ['PATH'],
                XDG_CACHE_HOME=str(deps / 'cache'))
     count = int(env.get('GIT_CONFIG_COUNT', '0'))
