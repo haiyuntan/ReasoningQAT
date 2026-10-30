@@ -1,6 +1,7 @@
 """Build pinned restored Lean sources; preserve original mathematical sources."""
 import argparse
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import sys
@@ -48,9 +49,26 @@ def main():
     for name, cwd, command in jobs:
         log = args.output / (name + '.log')
         print('BUILD', name, flush=True)
-        with log.open('w') as stream:
-            result = subprocess.run([str(toolchain / 'lake'), *command], cwd=cwd, env=env,
-                                    stdout=stream, stderr=subprocess.STDOUT, timeout=7200)
+        local = None
+        job_toolchain, job_env = toolchain, env
+        try:
+            if name == 'header' and os.environ.get('REALPROVER_LEAN_BUILD_LOCAL') == '1':
+                assert os.environ.get('SLURM_JOB_ID'), 'Local staging requires Slurm'
+                from stage_lean_local import stage
+                local = Path('/tmp') / ('realprover-tanhy-build-' + os.environ['SLURM_JOB_ID'])
+                report = stage(local)
+                save(args.output / 'local_copy_manifest.json', report)
+                cwd = local / 'lean_test_v4160'
+                job_toolchain = local / 'toolchain/bin'
+                job_env = dict(env, PATH=str(job_toolchain) + os.pathsep + env['PATH'])
+            with log.open('w') as stream:
+                result = subprocess.run([str(job_toolchain / 'lake'), *command], cwd=cwd, env=job_env,
+                                        stdout=stream, stderr=subprocess.STDOUT, timeout=7200)
+            if local is not None and result.returncode == 0:
+                shutil.copy2(cwd / 'Header.olean', workspace / 'Header.olean')
+        finally:
+            if local is not None:
+                shutil.rmtree(local, ignore_errors=True)
         checks.append({'name': name, 'exit_code': result.returncode, 'log': str(log.resolve())})
         save(args.output / 'build.json', {'status': 'BUILDING' if result.returncode == 0 else 'FAIL', 'checks': checks})
         result.check_returncode()
