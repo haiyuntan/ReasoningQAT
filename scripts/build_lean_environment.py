@@ -41,7 +41,7 @@ def main():
         '  "https://github.com/leanprover-community/repl.git" @ "v4.16.0"\n')
     jobs = [('jixia', deps / 'jixia', ['build']),
             ('interactive', deps / 'interactive', ['build']),
-            ('mathlib_cache', workspace, ['exe', 'cache', 'get']),
+            ('mathlib_cache', workspace, ['exe', 'cache', 'unpack' if os.environ.get('REALPROVER_LEAN_OFFLINE_CACHE') == '1' else 'get']),
             ('repl', workspace, ['build', 'repl']),
             ('header', workspace, ['env', 'lean', '-o', 'Header.olean', 'Header.lean'])]
     checks = []
