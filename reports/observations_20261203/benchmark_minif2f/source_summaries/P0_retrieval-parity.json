@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "queries": 128,
+  "mismatches": 0,
+  "cache_hits": 0,
+  "cache_misses": 128,
+  "cache_bytes": 63187,
+  "last_encoding_seconds": 0.044923563953489065,
+  "last_search_seconds": 0.07662280509248376,
+  "last_seconds": 0.4816074939444661
+}

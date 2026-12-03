@@ -956,6 +956,71 @@
       "file": "code/cluster/o3_nameonly_replicate_v1.sbatch",
       "bytes": 414,
       "sha256": "5f839a6022b56a3bfd77f5bdb8fa8efecc5ac3706f25ba6a4d69ea116ec55b90"
+    },
+    {
+      "file": "benchmark_minif2f/README.md",
+      "bytes": 1895,
+      "sha256": "cf4e2c7030cab218c9bcfdc34d5585bd6b22eac1092d3a2fc2e14a2ff0f2639a"
+    },
+    {
+      "file": "benchmark_minif2f/results.json",
+      "bytes": 7674,
+      "sha256": "1c9438d6205fa88d2ba86ea0c1b2667bb4225ebe29b9012301382354ba91f786"
+    },
+    {
+      "file": "benchmark_minif2f/P0_final_evaluation.json",
+      "bytes": 34103,
+      "sha256": "4f8e69b3603df9144b263029afd6bcf99c728b8c7f5768392e2cb8558c8dfc14"
+    },
+    {
+      "file": "benchmark_minif2f/results.csv",
+      "bytes": 504,
+      "sha256": "32745b7768159aed3bc948c1ff70d5da0550725dbb57c79bfa12a30e89f80689"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/FINAL-STOPPED-20261113.csv",
+      "bytes": 1281,
+      "sha256": "7d4ec627778450b44a7922e1710bb6ca8b308df60ffe2dc071564404352986b0"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/P0_baseline-status.json",
+      "bytes": 443,
+      "sha256": "d53e150e4b1e83f3f63f7b7860b68b735d76a304b5ee45be5c42dc138d30ae49"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/P0_retrieval-parity.json",
+      "bytes": 258,
+      "sha256": "a6cb4045021c168fec67903f7e1812b10383af0971dcafe5beddc6cf6c42cbea"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/FINAL-STOPPED-20261113.md",
+      "bytes": 3140,
+      "sha256": "2f0ab300b6fd8baa4a84ed6b9cce8c1679566849b2e2ca5b1991ae8aced59ace"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/USER_STOP.json",
+      "bytes": 377,
+      "sha256": "7b6fbd18804f1f36a84d5b6b30c36736c9a88bfac753bfd9c31cb418325ab67c"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/final-stopped-20261113.json",
+      "bytes": 7751,
+      "sha256": "870e9403b70274798126bb7cf109c4ab771e1f7344597f93ee017f8eee3274fe"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/P0_model-identity.json",
+      "bytes": 2287,
+      "sha256": "2d8f6bf9a3bd2ac2b0aadb7fbedbf0372f8fc7c2aa8c1567c094698c5e060a4d"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/P0_engine-profile.json",
+      "bytes": 116,
+      "sha256": "7e509f2b6cf59cf2571052c3382b55da41045550cd5317e0e46e069b6342bf53"
+    },
+    {
+      "file": "benchmark_minif2f/source_summaries/P0_receipt.json",
+      "bytes": 1881442,
+      "sha256": "99aa7cbcd6a16d23f97d5882716700fcc7d39b0a78d5e79699c513560fee5b3f"
     }
   ]
 }

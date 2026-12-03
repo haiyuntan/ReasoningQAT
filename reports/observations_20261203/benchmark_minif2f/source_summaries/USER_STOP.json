@@ -1,0 +1,9 @@
+{
+  "status": "STOPPED",
+  "requested_at": "2026-11-13T09:36:25.178779+08:00",
+  "scope": "REAL-Prover P1-P6 campaign only",
+  "automatic_resume_authorized": false,
+  "preserve_models_attempts_logs": true,
+  "controller_job_state": "CANCELLED",
+  "summary": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json"
+}

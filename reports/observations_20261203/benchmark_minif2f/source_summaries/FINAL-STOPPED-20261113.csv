@@ -1,0 +1,7 @@
+method,completed_problems,expected_problems,successes,success_rate_among_completed,success_rate_full_denominator,last_problem_ordinal,last_attempts,run_status,raw_output
+P1,244,244,18,0.07377049180327869,0.07377049180327869,244,64,COMPLETED,/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/shared-evaluations/formal/P1/eval/native
+P2,244,244,0,0.0,0.0,244,64,COMPLETED,/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/shared-evaluations/formal/P2/eval/native
+P3,184,244,91,0.4945652173913043,0.3729508196721312,185,51,TIMEOUT,/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P3/eval/native
+P4,140,244,69,0.4928571428571429,0.2827868852459016,141,34,TIMEOUT,/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P4/eval/native
+P5,64,244,32,0.5,0.13114754098360656,65,50,TIMEOUT,/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P5/eval/native
+P6,79,244,32,0.4050632911392405,0.13114754098360656,80,14,FAILED,/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/p6-resume-20261112-102533/formal/P6/eval/native

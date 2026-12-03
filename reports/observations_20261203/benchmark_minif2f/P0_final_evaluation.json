@@ -1,0 +1,1738 @@
+{
+  "expected_problems": 244,
+  "completed_problems": 244,
+  "lean_timeout_attempts": 0,
+  "lean_error_attempts": 0,
+  "successes": 126,
+  "success_rate": 0.5163934426229508,
+  "problems": [
+    {
+      "id": "244",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "245",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "246",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "247",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "248",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "249",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "250",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "251",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "252",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "253",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "254",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "255",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "256",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "257",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "258",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "259",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "260",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "261",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "262",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "263",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "264",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "265",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "266",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "267",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "268",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "269",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "270",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "271",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "272",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "273",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "274",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "275",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "276",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "277",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "278",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "279",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "280",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "281",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "282",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "283",
+      "success": true,
+      "completed": true,
+      "attempts": 16,
+      "failure_type": null
+    },
+    {
+      "id": "284",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "285",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "286",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "287",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "288",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "289",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "290",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "291",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "292",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "293",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "294",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "295",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "296",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "297",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "298",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "299",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "300",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "301",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "302",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "303",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "304",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "305",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "306",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "307",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "308",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "309",
+      "success": true,
+      "completed": true,
+      "attempts": 4,
+      "failure_type": null
+    },
+    {
+      "id": "310",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "311",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "312",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "313",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "314",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "315",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "316",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "317",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "318",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "319",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "320",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "321",
+      "success": true,
+      "completed": true,
+      "attempts": 3,
+      "failure_type": null
+    },
+    {
+      "id": "322",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "323",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "324",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "325",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "326",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "327",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "328",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "329",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "330",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "331",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "332",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "333",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "334",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "335",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "336",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "337",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "338",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "339",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "340",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "341",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "342",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "343",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "344",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "345",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "346",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "347",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "348",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "349",
+      "success": true,
+      "completed": true,
+      "attempts": 6,
+      "failure_type": null
+    },
+    {
+      "id": "350",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "351",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "352",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "353",
+      "success": true,
+      "completed": true,
+      "attempts": 3,
+      "failure_type": null
+    },
+    {
+      "id": "354",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "355",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "356",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "357",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "358",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "359",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "360",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "361",
+      "success": true,
+      "completed": true,
+      "attempts": 2,
+      "failure_type": null
+    },
+    {
+      "id": "362",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "363",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "364",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "365",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "366",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "367",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "368",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "369",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "370",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "371",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "372",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "373",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "374",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "375",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "376",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "377",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "378",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "379",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "380",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "381",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "382",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "383",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "384",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "385",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "386",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "387",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "388",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "389",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "390",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "391",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "392",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "393",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "394",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "395",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "396",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "397",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "398",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "399",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "400",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "401",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "402",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "403",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "404",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "405",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "406",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "407",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "408",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "409",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "410",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "411",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "412",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "413",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "414",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "415",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "416",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "417",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "418",
+      "success": true,
+      "completed": true,
+      "attempts": 4,
+      "failure_type": null
+    },
+    {
+      "id": "419",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "420",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "421",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "422",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "423",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "424",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "425",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "426",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "427",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "428",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "429",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "430",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "431",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "432",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "433",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "434",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "435",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "436",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "437",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "438",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "439",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "440",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "441",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "442",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "443",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "444",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "445",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "446",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "447",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "448",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "449",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "450",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "451",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "452",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "453",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "454",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "455",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "456",
+      "success": true,
+      "completed": true,
+      "attempts": 4,
+      "failure_type": null
+    },
+    {
+      "id": "457",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "458",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "459",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "460",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "461",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "462",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "463",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "464",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "465",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "466",
+      "success": true,
+      "completed": true,
+      "attempts": 2,
+      "failure_type": null
+    },
+    {
+      "id": "467",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "468",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "469",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "470",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "471",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "472",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "473",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "474",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "475",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "476",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "477",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "478",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "479",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "480",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "481",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "482",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "483",
+      "success": false,
+      "completed": true,
+      "attempts": 64,
+      "failure_type": "search_exhausted"
+    },
+    {
+      "id": "484",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "485",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "486",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    },
+    {
+      "id": "487",
+      "success": true,
+      "completed": true,
+      "attempts": 1,
+      "failure_type": null
+    }
+  ],
+  "protocol_sha256": "d72c863c6ca8fc3db9f34434f3181b5a38c79bdff873c440a8a4701f566176c3",
+  "dataset_sha256": "ff546d896fd3f635d32f5103e7bc20f1a52099c436911efe72920a5a1ef1ab38",
+  "seed": 2,
+  "native_exit_code": 0,
+  "engine_options": {
+    "gpu_memory_utilization": 0.7,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "max_num_batched_tokens": 8192
+  },
+  "retrieval_identity": {
+    "adapter_loaded": true,
+    "asset_manifest_sha256": "50659175ccb55d123d9e55aa55b2805c4b110d69f99facd1737e33263a8aca07",
+    "premises": 252444,
+    "source_revision": "3e5987dc1009a7addc935bcd7b4ae777738a0848",
+    "status": "ready"
+  },
+  "lean_version": "Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)",
+  "retrieval_requests": 311826,
+  "retrieval_ok": true
+}

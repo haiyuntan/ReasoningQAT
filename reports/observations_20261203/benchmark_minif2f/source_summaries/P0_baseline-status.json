@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "method": "P0_BF16",
+  "job_id": "313653",
+  "host": "gpuh09",
+  "engine_utilization": 0.7,
+  "shared_session_dir": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/shared-session",
+  "started_at": "2026-11-18T18:18:01.658814+08:00",
+  "successes": 126,
+  "success_rate": 0.5163934426229508,
+  "retrieval_stopped": true,
+  "finished_at": "2026-11-27T14:29:30.329321+08:00"
+}

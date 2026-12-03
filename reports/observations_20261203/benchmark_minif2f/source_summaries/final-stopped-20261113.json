@@ -1,0 +1,199 @@
+{
+  "started_at": "2026-11-13T09:34:48.820695+08:00",
+  "evaluation_root": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal",
+  "methods": {
+    "P1": {
+      "expected_problems": 244,
+      "completed_problems": 244,
+      "lean_timeout_attempts": 0,
+      "lean_error_attempts": 0,
+      "successes": 18,
+      "success_rate": 0.07377049180327869,
+      "protocol_sha256": "d72c863c6ca8fc3db9f34434f3181b5a38c79bdff873c440a8a4701f566176c3",
+      "dataset_sha256": "ff546d896fd3f635d32f5103e7bc20f1a52099c436911efe72920a5a1ef1ab38",
+      "seed": 2,
+      "native_exit_code": 0,
+      "engine_options": {
+        "gpu_memory_utilization": 0.7,
+        "max_model_len": 8192,
+        "max_num_seqs": 64,
+        "max_num_batched_tokens": 8192
+      },
+      "retrieval_identity": {
+        "adapter_loaded": true,
+        "asset_manifest_sha256": "50659175ccb55d123d9e55aa55b2805c4b110d69f99facd1737e33263a8aca07",
+        "premises": 252444,
+        "source_revision": "3e5987dc1009a7addc935bcd7b4ae777738a0848",
+        "status": "ready"
+      },
+      "lean_version": "Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)",
+      "retrieval_requests": 15057,
+      "retrieval_ok": false,
+      "success_rate_among_completed": 0.07377049180327869,
+      "started_problems": 244,
+      "last_problem": {
+        "id": "487",
+        "success": false,
+        "completed": true,
+        "attempts": 64,
+        "failure_type": "search_exhausted"
+      },
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/shared-evaluations/formal/P1/eval/native"
+    },
+    "P2": {
+      "expected_problems": 244,
+      "completed_problems": 244,
+      "lean_timeout_attempts": 0,
+      "lean_error_attempts": 0,
+      "successes": 0,
+      "success_rate": 0.0,
+      "protocol_sha256": "d72c863c6ca8fc3db9f34434f3181b5a38c79bdff873c440a8a4701f566176c3",
+      "dataset_sha256": "ff546d896fd3f635d32f5103e7bc20f1a52099c436911efe72920a5a1ef1ab38",
+      "seed": 2,
+      "native_exit_code": 0,
+      "engine_options": {
+        "gpu_memory_utilization": 0.85,
+        "max_model_len": 8192,
+        "max_num_seqs": 64,
+        "max_num_batched_tokens": 8192
+      },
+      "retrieval_identity": {
+        "adapter_loaded": true,
+        "asset_manifest_sha256": "50659175ccb55d123d9e55aa55b2805c4b110d69f99facd1737e33263a8aca07",
+        "premises": 252444,
+        "source_revision": "3e5987dc1009a7addc935bcd7b4ae777738a0848",
+        "status": "ready"
+      },
+      "lean_version": "Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)",
+      "retrieval_requests": 15617,
+      "retrieval_ok": false,
+      "success_rate_among_completed": 0.0,
+      "started_problems": 244,
+      "last_problem": {
+        "id": "487",
+        "success": false,
+        "completed": true,
+        "attempts": 64,
+        "failure_type": "search_exhausted"
+      },
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/shared-evaluations/formal/P2/eval/native"
+    },
+    "P3": {
+      "expected_problems": 244,
+      "completed_problems": 184,
+      "successes": 91,
+      "success_rate": 0.3729508196721312,
+      "success_rate_among_completed": 0.4945652173913043,
+      "started_problems": 185,
+      "last_problem": {
+        "id": "428",
+        "attempts": 51,
+        "success": false,
+        "completed": false
+      },
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P3/eval/native"
+    },
+    "P4": {
+      "expected_problems": 244,
+      "completed_problems": 140,
+      "successes": 69,
+      "success_rate": 0.2827868852459016,
+      "success_rate_among_completed": 0.4928571428571429,
+      "started_problems": 141,
+      "last_problem": {
+        "id": "384",
+        "attempts": 34,
+        "success": false,
+        "completed": false
+      },
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P4/eval/native"
+    },
+    "P5": {
+      "expected_problems": 244,
+      "completed_problems": 64,
+      "successes": 32,
+      "success_rate": 0.13114754098360656,
+      "success_rate_among_completed": 0.5,
+      "started_problems": 65,
+      "last_problem": {
+        "id": "308",
+        "attempts": 50,
+        "success": false,
+        "completed": false
+      },
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P5/eval/native",
+      "statistics_provenance": {
+        "completed_results": "compute-node snapshot progress-20261112.json",
+        "terminal_attempt_count": "stopped directory metadata observed2026-11-13; completed slots immutable"
+      }
+    },
+    "P6": {
+      "expected_problems": 244,
+      "completed_problems": 79,
+      "lean_timeout_attempts": 0,
+      "lean_error_attempts": 0,
+      "successes": 32,
+      "success_rate": 0.13114754098360656,
+      "resumed_attempts": 2180,
+      "source_fingerprint": "2f88ab13b09f5ea9d3d3545b3a02ae436d771a7b21b3a5c29302820e5bc3764a",
+      "evaluation_resume_sha256": "aa9029b0336cd7522ba44e131e8b45f9945ccb559e8c908b0132adfb1815758a",
+      "protocol_sha256": "d72c863c6ca8fc3db9f34434f3181b5a38c79bdff873c440a8a4701f566176c3",
+      "dataset_sha256": "ff546d896fd3f635d32f5103e7bc20f1a52099c436911efe72920a5a1ef1ab38",
+      "seed": 2,
+      "native_exit_code": 1,
+      "engine_options": {
+        "gpu_memory_utilization": 0.85,
+        "max_model_len": 8192,
+        "max_num_seqs": 64,
+        "max_num_batched_tokens": 8192
+      },
+      "retrieval_identity": {
+        "adapter_loaded": true,
+        "asset_manifest_sha256": "50659175ccb55d123d9e55aa55b2805c4b110d69f99facd1737e33263a8aca07",
+        "premises": 252444,
+        "source_revision": "3e5987dc1009a7addc935bcd7b4ae777738a0848",
+        "status": "ready"
+      },
+      "lean_version": "Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)",
+      "retrieval_requests": 2027,
+      "retrieval_ok": false,
+      "success_rate_among_completed": 0.4050632911392405,
+      "started_problems": 80,
+      "last_problem": {
+        "id": "323",
+        "success": false,
+        "completed": false,
+        "attempts": 14,
+        "failure_type": "missing_or_runtime_failure"
+      },
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/p6-resume-20261112-102533/formal/P6/eval/native",
+      "statistics_provenance": {
+        "stored_native_aggregate": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/p6-resume-20261112-102533/formal/P6/eval/evaluation.json",
+        "produced_on_compute_node": true
+      }
+    }
+  },
+  "status": "STOPPED_BY_USER_PARTIAL_RESULTS_RETAINED",
+  "finished_at": "2026-11-13T09:49:05.692674+08:00",
+  "job_states": {
+    "P1": "COMPLETED",
+    "P2": "COMPLETED",
+    "P3": "TIMEOUT",
+    "P4": "TIMEOUT",
+    "P5": "TIMEOUT",
+    "P6": "FAILED"
+  },
+  "controller_job": {
+    "job_id": "295877",
+    "state": "CANCELLED"
+  },
+  "notes": [
+    "P0 formal excluded by user.",
+    "P1/P2 full244; P3-P6 partial.",
+    "A completed problem has a verified success or64 valid attempt slots.",
+    "Success requires full Lean verifier executed/success markers.",
+    "Retrieval errors retained diagnostically, do not invalidate completion under user instruction.",
+    "Ratios among completed problems are conditional on the evaluated subset, not final244-problem accuracy.",
+    "No training/evaluation/retrieval has been restarted."
+  ]
+}

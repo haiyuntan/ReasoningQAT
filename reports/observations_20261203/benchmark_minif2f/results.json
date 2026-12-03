@@ -1,0 +1,155 @@
+{
+  "dataset": "miniF2F-test",
+  "problems": 244,
+  "success_definition": "Complete Lean verifier success within frozen up-to64 attempt budget; completed unsuccessful problems require64 valid attempt slots",
+  "rows": [
+    {
+      "model": "P0_BF16",
+      "completed": 244,
+      "expected": 244,
+      "successes": 126,
+      "accuracy_completed": 0.5163934426229508,
+      "successes_over244": 0.5163934426229508,
+      "status": "COMPLETE",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/eval/evaluation.json"
+    },
+    {
+      "model": "P1",
+      "completed": 244,
+      "expected": 244,
+      "successes": 18,
+      "accuracy_completed": 0.07377049180327869,
+      "successes_over244": 0.07377049180327869,
+      "status": "COMPLETE",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/shared-evaluations/formal/P1/eval/native"
+    },
+    {
+      "model": "P2",
+      "completed": 244,
+      "expected": 244,
+      "successes": 0,
+      "accuracy_completed": 0.0,
+      "successes_over244": 0.0,
+      "status": "COMPLETE",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/shared-evaluations/formal/P2/eval/native"
+    },
+    {
+      "model": "P3",
+      "completed": 184,
+      "expected": 244,
+      "successes": 91,
+      "accuracy_completed": 0.4945652173913043,
+      "successes_over244": 0.3729508196721312,
+      "status": "STOPPED_PARTIAL",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P3/eval/native"
+    },
+    {
+      "model": "P4",
+      "completed": 140,
+      "expected": 244,
+      "successes": 69,
+      "accuracy_completed": 0.4928571428571429,
+      "successes_over244": 0.2827868852459016,
+      "status": "STOPPED_PARTIAL",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P4/eval/native"
+    },
+    {
+      "model": "P5",
+      "completed": 64,
+      "expected": 244,
+      "successes": 32,
+      "accuracy_completed": 0.5,
+      "successes_over244": 0.13114754098360656,
+      "status": "STOPPED_PARTIAL",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261105-105039-675017_optimize_and_resume/evaluation/formal/P5/eval/native"
+    },
+    {
+      "model": "P6",
+      "completed": 79,
+      "expected": 244,
+      "successes": 32,
+      "accuracy_completed": 0.4050632911392405,
+      "successes_over244": 0.13114754098360656,
+      "status": "STOPPED_PARTIAL",
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "raw_output": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/p6-resume-20261112-102533/formal/P6/eval/native"
+    }
+  ],
+  "limits": [
+    "P3-P6 incomplete evaluated subsets differ; do not rank using completed-subset accuracy",
+    "Successes divided by244 for partial runs is a cumulative verified lower bound, not final accuracy",
+    "P0 is independent original BF16 baseline completed2026-11-27; old P1-P6 formal batch remained user-stopped",
+    "P0 shares retrieval and evaluation on one GPU at vLLM0.70; other jobs used recorded same-card0.70/client0.85 engineering profiles and resumed layouts; not a perfectly uniform serving comparison",
+    "Normal failed complete attempts retained; retrieval errors diagnostic under user-approved completion rule",
+    "P0 progress.json was stale239/244; final eval/evaluation.json and PASS baseline-status.json are authoritative",
+    "Observation candidate PairAcc/RobustAcc is separate from this benchmark",
+    "No benchmark evaluation restarted for this publication"
+  ],
+  "sources": [
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/final-stopped-20261113.json",
+      "file": "source_summaries/final-stopped-20261113.json",
+      "bytes": 7751,
+      "sha256": "870e9403b70274798126bb7cf109c4ab771e1f7344597f93ee017f8eee3274fe"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/FINAL-STOPPED-20261113.csv",
+      "file": "source_summaries/FINAL-STOPPED-20261113.csv",
+      "bytes": 1281,
+      "sha256": "7d4ec627778450b44a7922e1710bb6ca8b308df60ffe2dc071564404352986b0"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/FINAL-STOPPED-20261113.md",
+      "file": "source_summaries/FINAL-STOPPED-20261113.md",
+      "bytes": 3140,
+      "sha256": "2f0ab300b6fd8baa4a84ed6b9cce8c1679566849b2e2ca5b1991ae8aced59ace"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/formal_20261031_083503_dynamic/control/USER_STOP.json",
+      "file": "source_summaries/USER_STOP.json",
+      "bytes": 377,
+      "sha256": "7b6fbd18804f1f36a84d5b6b30c36736c9a88bfac753bfd9c31cb418325ab67c"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/baseline-status.json",
+      "file": "source_summaries/P0_baseline-status.json",
+      "bytes": 443,
+      "sha256": "d53e150e4b1e83f3f63f7b7860b68b735d76a304b5ee45be5c42dc138d30ae49"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/model-identity.json",
+      "file": "source_summaries/P0_model-identity.json",
+      "bytes": 2287,
+      "sha256": "2d8f6bf9a3bd2ac2b0aadb7fbedbf0372f8fc7c2aa8c1567c094698c5e060a4d"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/engine-profile.json",
+      "file": "source_summaries/P0_engine-profile.json",
+      "bytes": 116,
+      "sha256": "7e509f2b6cf59cf2571052c3382b55da41045550cd5317e0e46e069b6342bf53"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/receipt.json",
+      "file": "source_summaries/P0_receipt.json",
+      "bytes": 1881442,
+      "sha256": "99aa7cbcd6a16d23f97d5882716700fcc7d39b0a78d5e79699c513560fee5b3f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/retrieval-parity.json",
+      "file": "source_summaries/P0_retrieval-parity.json",
+      "bytes": 258,
+      "sha256": "a6cb4045021c168fec67903f7e1812b10383af0971dcafe5beddc6cf6c42cbea"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261118-153538-497098_bf16_shared_baseline/eval/evaluation.json",
+      "file": "P0_final_evaluation.json",
+      "source_sha256": "af36d8a7a266a3dca93b1babfcbc953dd8c40caea844e47add667a300800443a",
+      "transformation": "Existing aggregate only; raw_evidence field omitted; no raw attempts recomputed"
+    }
+  ]
+}

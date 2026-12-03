@@ -4,6 +4,10 @@
 
 本分支是独立审查快照，保留原实验分支。入口为本页，结果JSON、方案和代码均使用相对链接。
 
+## miniF2F-test 正式benchmark
+
+[P0–P6 benchmark结果、完成状态和比较限制](benchmark_minif2f/README.md)。P0/P1/P2完整，P3–P6仅为停止时部分结果。
+
 ## 核心结论与限制
 
 - O0：真实state–tactic参考NLL已完成确认及复核。P4相对P0的平均NLL增量分别约+0.1056和+0.0961。
