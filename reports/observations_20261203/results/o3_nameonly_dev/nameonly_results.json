@@ -1,0 +1,98 @@
+{
+  "status": "NAMEONLY_ALL_MODELS_DEV_ANALYSIS_COMPLETE",
+  "groups": 85,
+  "results": {
+    "P0": {
+      "full_nll": 0.07096619134635679,
+      "nameonly_nll": 0.32605911779509295,
+      "gain": 3.4822033265057732,
+      "delta_vs_p0": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "P1": {
+      "full_nll": 6.372227317871489,
+      "nameonly_nll": 6.60092012965367,
+      "gain": 3.2444394728716683,
+      "delta_vs_p0": -0.23776385363410502,
+      "ci95": [
+        -3.073952192558962,
+        2.452909671559052
+      ]
+    },
+    "P2": {
+      "full_nll": 14.931464221052549,
+      "nameonly_nll": 14.934016567805665,
+      "gain": 0.03287512835334329,
+      "delta_vs_p0": -3.44932819815243,
+      "ci95": [
+        -4.786833853160633,
+        -2.261743409212898
+      ]
+    },
+    "P3": {
+      "full_nll": 0.16331383059179466,
+      "nameonly_nll": 0.409657858775724,
+      "gain": 3.612470110724954,
+      "delta_vs_p0": 0.13026678421918084,
+      "ci95": [
+        -0.478644120833453,
+        0.7947379762986126
+      ]
+    },
+    "P4": {
+      "full_nll": 0.15037106504650374,
+      "nameonly_nll": 0.3666041731951781,
+      "gain": 3.173116257611443,
+      "delta_vs_p0": -0.3090870688943302,
+      "ci95": [
+        -0.9064066269818474,
+        0.2781739103092866
+      ]
+    },
+    "P5": {
+      "full_nll": 0.2000670726834406,
+      "nameonly_nll": 0.4220258371551412,
+      "gain": 3.223007258246927,
+      "delta_vs_p0": -0.2591960682588465,
+      "ci95": [
+        -1.0032752337175257,
+        0.4620242090786204
+      ]
+    },
+    "P6": {
+      "full_nll": 0.1959369953102187,
+      "nameonly_nll": 0.4489430816726114,
+      "gain": 3.6890985376694623,
+      "delta_vs_p0": 0.2068952111636891,
+      "ci95": [
+        -0.3332393918317907,
+        0.7896001423106473
+      ]
+    }
+  },
+  "source_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P0/scores.jsonl": "c55b3e913c24a9973d32bfb39d443b065b8faa20f2774a99257bd0170870a4d3",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-184114-502210_o3_nameonly_dev_p0_v1/P0/scores.jsonl": "142ccb37fa9cd41fd27c9b97d7d2c38851e6fcd2a97818a73e4c4a09e174cc82",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P1/scores.jsonl": "a44653842c61701c59ce50794c1e828bcb924261e11f1d52573e071982ada0ff",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/P1/scores.jsonl": "8dca01001bc49a12dbbd4d1f4ed14b99c05f67e53cb7b4d4ce8be2419dfe8677",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P2/scores.jsonl": "a0c3abf218c7c2eacf7d0fae357e7747ca96416c6e9fc3707a46a31d3012d732",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/P2/scores.jsonl": "2a1f25394b9ba7ae6a8e89ca9b61651fd5ff99f097bdc8ea6f7310d7729fd67e",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P3/scores.jsonl": "4cdc26dc80371e03d578e1800438a87b88bc31cfa259cda124f993ec9d979b54",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/P3/scores.jsonl": "67fb83a05f680ba6b7e43bff7dfd1e46d5e5008af36545d1e58029cf931dda85",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P4/scores.jsonl": "0b7a49c7fd941defdcfa6b653054ed00337495bf94dc581f3f442fda3fdb5063",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/P4/scores.jsonl": "2b2b89bc061a44db1422b599f2606497afe8e39d61bc7bba05437a2b19a21514",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P5/scores.jsonl": "8230ffe83b0dfbcad3f464424d763404a4a9a2481a532c6e1660c70b9c4676ba",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/P5/scores.jsonl": "7bc0e687b9d70b21f793e523f4c5c1ce24bea715afd4c87ff687d056504f1101",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212547-117323_o3_controls_score_v1/P6/scores.jsonl": "ff2570eced04013559da09dc621a60cac122ce1bf4c82c161a2348d19c4064ee",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/P6/scores.jsonl": "ade98e9005a66ca215c0eff8ca81406ea3f1e58850845201f5f1f0dad9720f39"
+  },
+  "limits": [
+    "Exploratory dev; not confirmation",
+    "Length reduction confounds pure information attribution",
+    "Reference teacher-forced likelihood, not Lean proof accuracy",
+    "Other checkpoints exploratory; primary P4 versus P0"
+  ]
+}

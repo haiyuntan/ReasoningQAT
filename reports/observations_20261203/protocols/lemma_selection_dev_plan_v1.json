@@ -1,0 +1,24 @@
+{
+  "status": "DEV_FEASIBILITY_ONLY_BEFORE_NEW_SCORES",
+  "purpose": "Explore whether natural global lemma choice provides common-support capability comparator to O1 binding",
+  "source": "Frozen O3 dev accepted85 groups; no new confirm/replicate selection",
+  "candidate_rules": [
+    "Both names occur in actual original six retrieval entries",
+    "Exactly one global lemma identifier replaced in original tactic",
+    "Equal complete target token count for reference and foil in both original/permuted retrieval order",
+    "No statements fabricated; no reference or foil length truncation"
+  ],
+  "review": "Full-context source-only AI review and independent verification; reject plausible applicable foils, unresolved elaboration, malformed or degenerate source; preserve exclusions",
+  "next_gate": [
+    "All selected candidates reviewed before scoring",
+    "P0-only dev margins and input/target lengths first",
+    "Compare O1 pair accuracy estimand only; different number of formatting variants means robust accuracy not directly comparable",
+    "Exact tactic-family plus frozen P0 difficulty/length strata; report coverage and NO_COMMON_SUPPORT rather than loosen after outcomes"
+  ],
+  "limits": [
+    "Exploratory after prior O1/O3 findings, not preregistered confirmation",
+    "Separate group pools and different mathematical tasks remain confounds even with covariate matching",
+    "No claim of binding specificity from dev comparison",
+    "No W2-score-based inclusion, training, Lean or online retrieval"
+  ]
+}

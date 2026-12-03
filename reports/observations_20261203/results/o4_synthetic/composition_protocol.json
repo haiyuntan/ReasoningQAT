@@ -1,0 +1,64 @@
+{
+  "status": "PREREGISTERED_BEFORE_FORWARD",
+  "kind": "O4_SYNTHETIC_CONTROL_ONLY",
+  "budgets": {
+    "pilot": 32,
+    "dev": 64,
+    "confirm": 500,
+    "replicate": 250
+  },
+  "seeds": {
+    "data": 1701,
+    "split": 1702,
+    "bootstrap": 1703,
+    "intervention": 1704
+  },
+  "source_kind": "synthetic-fixture",
+  "primary": "P4 versus P0: (margin_comb-margin_balanced)_P4 - (margin_comb-margin_balanced)_P0",
+  "margin": "sum reference target logprob minus sum foil target logprob; EOS excluded",
+  "threshold": 0.2,
+  "tail": "two-sided",
+  "bootstrap": 10000,
+  "paired_unit": "fixture group_id",
+  "stopping": "fixed budgets, no stopping or task selection by p-value",
+  "models": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "profile": "same O0 eager BF16; P1 native unfused bias; batch1",
+  "max_total_tokens": 4096,
+  "parity": {
+    "pilot_groups": 32,
+    "two_shapes": true,
+    "token_absdiff_p95": 0.02,
+    "margin_sign_agreement": 0.99,
+    "near_zero": 0.0001
+  },
+  "constraints": "same K leaves, K-1 And.intro, exact target token count, endpoint foil swap and root LCA, independent nonce groups across splits",
+  "limits": [
+    "Synthetic logical conjunction control, not natural REAL-Prover findings or full theorem success",
+    "Structural type checking only; no Lean correctness certification",
+    "No semantic-binding specificity claim, no attention-circuit claim",
+    "Does not repair missing common support in natural AST data",
+    "Existing O0 confirm results not used to select these cases"
+  ],
+  "data_sha256": "b577bf91b05c31f78e033e43e7482793692a8884f783a9b48b74d5f821c5b80e",
+  "code_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/build_composition_control.py": "6b466cd75caf22048e1bdae8155e5f6e352f5b03c86dedaa9a2087c0748768ef",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/extension_rules.py": "9cfadd0257c6a2489f0fd6b15d8a2ee0e8e9fab20f9ef7281a8a41d91a13865c",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_composition_control.py": "96e7b8bc22b70804a4b502ab54c29507c40282414f70fd2f16408a097b256e4f"
+  },
+  "original_code_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/observe_dev.py": "10f985a54106915bd06f6590864eba34e49569c07e2f1b6b805501c5249e0f65",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_pilot.py": "6ff34b832128f4840a7e385993161a8b10bbb653bb5a981760e3750b8a09addf",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/observation_dev.py": "8881ef4f7c4ddc73050947021c5c8f6ebc8d7bcd24d1077994e15696e300c629",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/observation_confirm.py": "1ef73429fd439978a1a5bda5ff4c5494b11183e1c5d35b0890109213424f1099",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/summarize_o0.py": "a00573b2e051d6af4904e8540bcc0e3422836356436a1e41e018cbf8f6e295dc",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/freeze_o0.py": "053698408010ee7e214b81751d2dae7ec3583978a83f95c992cd4c7ef1f96166"
+  }
+}

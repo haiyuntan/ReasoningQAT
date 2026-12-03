@@ -1,0 +1,42 @@
+{
+  "status": "O3_REPLICATE_ANALYSIS_COMPLETE",
+  "groups": 104,
+  "models": {
+    "P0": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    },
+    "P4": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    },
+    "P3": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    },
+    "P6": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    },
+    "P5": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    },
+    "P1": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    },
+    "P2": {
+      "status": "O3_REPLICATE_FOUR_CONDITION_COMPLETE",
+      "groups": 104,
+      "variants": 4
+    }
+  },
+  "current_model": "P2"
+}

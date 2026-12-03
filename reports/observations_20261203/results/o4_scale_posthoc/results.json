@@ -1,0 +1,749 @@
+{
+  "status": "COMPLETE_POSTHOC_DIAGNOSTIC_NOT_NEW_CONFIRM",
+  "source_kind": "synthetic-fixture",
+  "scale": "positive no-intercept least squares on fixed dev margins, not model weight training",
+  "CI": "group bootstrap conditional on fitted dev scale; fit uncertainty not included",
+  "interpretation": "Positive raw depth DID alone does not mean stronger depth damage; inspect absolute margins, accuracy and scale-adjusted effects",
+  "limits": [
+    "Designed after observing raw synthetic depth DID; existing confirm/replicate are post-hoc diagnostics, not newly preregistered confirmation",
+    "Does not replace natural O1/O2 Walsh decomposition",
+    "Conjunction fixture display order and target structure remain possible shortcuts"
+  ],
+  "results": [
+    {
+      "model": "P0",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 1.0,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 0.0,
+      "raw_ci95": [
+        0.0,
+        0.0
+      ],
+      "scale_adjusted_depth_DID": 0.0,
+      "adjusted_ci95": [
+        0.0,
+        0.0
+      ],
+      "raw_margin_mse": 0.0,
+      "rescaled_margin_mse": 0.0,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P0",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 1.0,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 0.0,
+      "raw_ci95": [
+        0.0,
+        0.0
+      ],
+      "scale_adjusted_depth_DID": 0.0,
+      "adjusted_ci95": [
+        0.0,
+        0.0
+      ],
+      "raw_margin_mse": 0.0,
+      "rescaled_margin_mse": 0.0,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P0",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 1.0,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 0.0,
+      "raw_ci95": [
+        0.0,
+        0.0
+      ],
+      "scale_adjusted_depth_DID": 0.0,
+      "adjusted_ci95": [
+        0.0,
+        0.0
+      ],
+      "raw_margin_mse": 0.0,
+      "rescaled_margin_mse": 0.0,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P1",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 0.08250651209713931,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        1.5073382332921028,
+        3.8988181799650192
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        0.515625,
+        0.6875
+      ],
+      "raw_depth_DID": 11.866329304873943,
+      "raw_ci95": [
+        8.265600797533988,
+        15.42125844489783
+      ],
+      "scale_adjusted_depth_DID": 3.173216719863902,
+      "adjusted_ci95": [
+        -0.2797581812055904,
+        6.539282390112836
+      ],
+      "raw_margin_mse": 636.2905499633282,
+      "rescaled_margin_mse": 110.09774979268234,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P1",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 0.08250651209713931,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        3.278322368621826,
+        3.7381859998703004
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        0.596,
+        0.66
+      ],
+      "raw_depth_DID": 10.448051478385926,
+      "raw_ci95": [
+        9.217367756938934,
+        11.631332017970085
+      ],
+      "scale_adjusted_depth_DID": 1.2839541726868202,
+      "adjusted_ci95": [
+        0.1010421654497772,
+        2.4332164604122455
+      ],
+      "raw_margin_mse": 626.7842536654413,
+      "rescaled_margin_mse": 100.88779959554597,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P1",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 0.08250651209713931,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        4.043693120956421,
+        3.5549111213684084
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        0.648,
+        0.664
+      ],
+      "raw_depth_DID": 8.967968999862672,
+      "raw_ci95": [
+        7.3314627097606655,
+        10.583570011377335
+      ],
+      "scale_adjusted_depth_DID": 0.2914615411477993,
+      "adjusted_ci95": [
+        -1.2826760442563876,
+        1.8297825401498238
+      ],
+      "raw_margin_mse": 558.448053190613,
+      "rescaled_margin_mse": 92.10347969805898,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P2",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 0.0003521792409427792,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        0.054846152663230896,
+        -0.03917519748210907
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        0.703125,
+        0.421875
+      ],
+      "raw_depth_DID": 9.380828008055687,
+      "raw_ci95": [
+        8.303942757099867,
+        10.537072635442017
+      ],
+      "scale_adjusted_depth_DID": -0.09068450489032154,
+      "adjusted_ci95": [
+        -0.13774148052646107,
+        -0.04363709308886908
+      ],
+      "raw_margin_mse": 624.6659716815982,
+      "rescaled_margin_mse": 0.02140369441836399,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P2",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 0.0003521792409427792,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        0.0381632080078125,
+        -0.02895255470275879
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        0.614,
+        0.398
+      ],
+      "raw_depth_DID": 9.92107208442688,
+      "raw_ci95": [
+        9.514321656703949,
+        10.317210122299194
+      ],
+      "scale_adjusted_depth_DID": -0.06359813029617253,
+      "adjusted_ci95": [
+        -0.07981535161065452,
+        -0.04720285349297524
+      ],
+      "raw_margin_mse": 697.8594488355843,
+      "rescaled_margin_mse": 0.0235753743371587,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P2",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 0.0003521792409427792,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        0.07190850448608399,
+        -0.02067041015625
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        0.704,
+        0.468
+      ],
+      "raw_depth_DID": 9.364172084808349,
+      "raw_ci95": [
+        8.835593629360199,
+        9.901756637001037
+      ],
+      "scale_adjusted_depth_DID": -0.08924844325356257,
+      "adjusted_ci95": [
+        -0.111123712499422,
+        -0.06754068329747508
+      ],
+      "raw_margin_mse": 636.3676989109135,
+      "rescaled_margin_mse": 0.02122109980474189,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P3",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 0.8478648666098944,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        22.381598994135857,
+        19.374024838209152
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 6.4672752022743225,
+      "raw_ci95": [
+        5.18960051573813,
+        7.768177566677331
+      ],
+      "scale_adjusted_depth_DID": 5.025817731313252,
+      "adjusted_ci95": [
+        3.879057653110962,
+        6.183849374932826
+      ],
+      "raw_margin_mse": 34.82880690532329,
+      "rescaled_margin_mse": 20.3611580403497,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P3",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 0.8478648666098944,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        23.543997396469116,
+        20.36809690284729
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 6.812287353515625,
+      "raw_ci95": [
+        6.411348464679718,
+        7.215805089235306
+      ],
+      "scale_adjusted_depth_DID": 5.2927330630659375,
+      "adjusted_ci95": [
+        4.938168625778266,
+        5.648072736954279
+      ],
+      "raw_margin_mse": 35.312740667225064,
+      "rescaled_margin_mse": 18.34407451136302,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P3",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 0.8478648666098944,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        22.85243687438965,
+        19.86018298339844
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 6.464497108459472,
+      "raw_ci95": [
+        5.884026665401459,
+        7.057917727565766
+      ],
+      "scale_adjusted_depth_DID": 5.025793033721028,
+      "adjusted_ci95": [
+        4.508196593465272,
+        5.5503819949481885
+      ],
+      "raw_margin_mse": 30.61881336526147,
+      "rescaled_margin_mse": 17.7566331647438,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P4",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 0.7942256540921452,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        21.306501522660255,
+        17.234263449907303
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 5.402611285448074,
+      "raw_ci95": [
+        4.174372078850865,
+        6.655124170705675
+      ],
+      "scale_adjusted_depth_DID": 3.4529303561887996,
+      "adjusted_ci95": [
+        2.40515451894077,
+        4.530254032873191
+      ],
+      "raw_margin_mse": 39.45776270679262,
+      "rescaled_margin_mse": 12.989747208946351,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P4",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 0.7942256540921452,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        22.522170198440552,
+        18.42197347831726
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 5.8879911270141605,
+      "raw_ci95": [
+        5.498960128545761,
+        6.281343992900848
+      ],
+      "scale_adjusted_depth_DID": 3.832678305964667,
+      "adjusted_ci95": [
+        3.5050702842828927,
+        4.161492821624424
+      ],
+      "raw_margin_mse": 41.403036991678064,
+      "rescaled_margin_mse": 12.472314680921896,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P4",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 0.7942256540921452,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        21.74255660247803,
+        17.86332067489624
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 5.577515071868897,
+      "raw_ci95": [
+        5.047519597053528,
+        6.131346640968323
+      ],
+      "scale_adjusted_depth_DID": 3.6315583205434794,
+      "adjusted_ci95": [
+        3.1829306646387634,
+        4.097277722238481
+      ],
+      "raw_margin_mse": 35.63344054647822,
+      "rescaled_margin_mse": 11.512676114237571,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P5",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 0.630884746989775,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        16.606066718697548,
+        12.943182989954948
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 5.811965629458427,
+      "raw_ci95": [
+        4.854830227419734,
+        6.83768051713705
+      ],
+      "scale_adjusted_depth_DID": 2.3146542113722877,
+      "adjusted_ci95": [
+        1.7153107590232208,
+        2.9458554494348577
+      ],
+      "raw_margin_mse": 95.28112248606084,
+      "rescaled_margin_mse": 10.115778578692254,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P5",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 0.630884746989775,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        17.67702195739746,
+        13.645686933517457
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 5.956852823257447,
+      "raw_ci95": [
+        5.58435850481987,
+        6.320804773473739
+      ],
+      "scale_adjusted_depth_DID": 2.2700603389476517,
+      "adjusted_ci95": [
+        2.0219622427554835,
+        2.511309822706521
+      ],
+      "raw_margin_mse": 105.86022352149156,
+      "rescaled_margin_mse": 9.6874529499567,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P5",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 0.630884746989775,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        16.615380737304687,
+        12.746767242431641
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 5.588137504577637,
+      "raw_ci95": [
+        5.091109794521332,
+        6.088612878799438
+      ],
+      "scale_adjusted_depth_DID": 2.0975064667607,
+      "adjusted_ci95": [
+        1.766852952432107,
+        2.4275512246472912
+      ],
+      "raw_margin_mse": 102.84418101040781,
+      "rescaled_margin_mse": 9.493431812549181,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P6",
+      "phase": "dev",
+      "groups": 64,
+      "positive_scale_fit_dev": 0.8059907691353424,
+      "P0_mean_margins": [
+        28.239339724183083,
+        18.764490365982056
+      ],
+      "model_mean_margins": [
+        21.09205538034439,
+        18.565139666199684
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 6.94793364405632,
+      "raw_ci95": [
+        5.6566887650638815,
+        8.273435699939728
+      ],
+      "scale_adjusted_depth_DID": 5.109725407513244,
+      "adjusted_ci95": [
+        3.994854341769606,
+        6.2435409827231245
+      ],
+      "raw_margin_mse": 41.63874198859618,
+      "rescaled_margin_mse": 18.110812584469745,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P6",
+      "phase": "confirm",
+      "groups": 500,
+      "positive_scale_fit_dev": 0.8059907691353424,
+      "P0_mean_margins": [
+        29.87500869178772,
+        19.88682084465027
+      ],
+      "model_mean_margins": [
+        21.90641282081604,
+        19.823931650161743
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 7.905706676483154,
+      "raw_ci95": [
+        7.447598392438889,
+        8.374918326759339
+      ],
+      "scale_adjusted_depth_DID": 5.967906034528297,
+      "adjusted_ci95": [
+        5.564844346866213,
+        6.373547568537616
+      ],
+      "raw_margin_mse": 47.15840919997604,
+      "rescaled_margin_mse": 19.52488920057199,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    },
+    {
+      "model": "P6",
+      "phase": "replicate",
+      "groups": 250,
+      "positive_scale_fit_dev": 0.8059907691353424,
+      "P0_mean_margins": [
+        28.587726726531983,
+        19.1309757270813
+      ],
+      "model_mean_margins": [
+        21.18818338394165,
+        19.151553325653076
+      ],
+      "P0_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "model_pair_accuracy": [
+        1.0,
+        1.0
+      ],
+      "raw_depth_DID": 7.420120941162109,
+      "raw_ci95": [
+        6.79540607585907,
+        8.046978395080567
+      ],
+      "scale_adjusted_depth_DID": 5.585423953280101,
+      "adjusted_ci95": [
+        5.047029647738237,
+        6.124040461505832
+      ],
+      "raw_margin_mse": 40.61183014358896,
+      "rescaled_margin_mse": 17.66690352034416,
+      "status": "EXPLORATORY_POSTHOC_SCORE_SPACE_CONTROL"
+    }
+  ]
+}

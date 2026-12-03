@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_BEFORE_O3_CONFIRM_CONTENT_OR_SCORES",
+  "purpose": "Independent group held-out replication of O3 evidence response, precision-limited",
+  "pool": "Original expanded_confirm_sealed O3 syntax candidates only; original group IDs preserved; no dev overlap",
+  "candidate_budget": 512,
+  "selection": "One candidate per group by existing expanded-v2 sample rank;512 groups by existing group rank before token/name-exposure filters; no replacements based on model scores",
+  "primary": "P4 minus P0 of logp(reference|Rplus)-logp(reference|Rctrl), sequence nats, two-sided paired10000 group bootstrap seed1703",
+  "secondary": "P1,P2,P3,P5,P6 gains and deletion/permutation responses exploratory; report all absolute condition NLL and sequence logprob",
+  "controls": "Authentic donor entries from frozen expanded-dev pool only; exact entry/whole-input token length, whitespace field format, target IDs and state preserved; content irrelevance reviewed before forward",
+  "review": "AI content review with separate verification; record model and source context, no human/Lean certification; all selected content reviewed before any scoring",
+  "power": "Dev85 estimates about2460 effective groups for0.2nats80% power. This512-candidate design cannot claim that power; fixed resource budget, report actualN and CI, no outcome-based expansion",
+  "forbidden": "No label relaxation, score-based selection, fabricated theorem statements, training, online retrieval, Lean or O5/O6",
+  "scope": "No binding-specificity or theorem accuracy inference; no name-only control means copying/type information not separated"
+}

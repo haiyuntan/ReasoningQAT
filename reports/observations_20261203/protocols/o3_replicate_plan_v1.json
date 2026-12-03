@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_BEFORE_O3_REPLICATE_CONTENT_AND_FORWARD",
+  "purpose": "Same-source held-out replication of O3 evidence response; independent mathematical groups, not independent source",
+  "pool": "Original expanded_replicate_sealed O3 syntax candidates only; preserve group IDs; no dev/confirm overlap",
+  "candidate_budget": 512,
+  "selection": "One candidate per group by existing expanded-v2 sample rank;512 groups by existing group rank before token/name-exposure filters; no replacements based on model scores",
+  "primary": "P4 minus P0 of logp(reference|Rplus)-logp(reference|Rctrl), sequence nats, two-sided paired10000 group bootstrap seed1703",
+  "secondary": "P1,P2,P3,P5,P6 gains and deletion/permutation responses exploratory; report all absolute condition NLL and sequence logprob",
+  "controls": "Authentic donor entries from frozen expanded-dev pool only; exact entry/whole-input token length, whitespace field format, target IDs and state preserved; content irrelevance reviewed before forward",
+  "review": "Two source-only independent AI reviewers: gpt-6-luna/high and gpt-6.1-sol/low; require same donor consensus and complete programmatic gate before forward; not human or Lean certification",
+  "power": "Fixed512 candidate budget; actual reviewed N likely much lower. No claim of 0.2nats80% power; no result-based replacements or expansion",
+  "forbidden": "No label relaxation, score-based selection, fabricated theorem statements, training, online retrieval, Lean or O5/O6",
+  "scope": "Primary Rplus-Rctrl response; deletion/permutation secondary. Name-only may be added as prespecified secondary information-removal sensitivity, following validated development transformation; shortened input confounds causal interpretation"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "O3_CONFIRM_REVIEW_AND_PROGRAMMATIC_GATE_COMPLETE_NO_FORWARD",
+  "source_cases": 326,
+  "accepted_groups": 165,
+  "excluded": 161,
+  "source_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-223850-040796_o3_confirm_control_packet_v1/O3_control_review_packet.jsonl": "ee3d6c9398c11f5e3180d6e9343a7c07c22fb31fdc57d1497ca90929241100f5",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-223850-040796_o3_confirm_control_packet_v1/content_review_luna_high_confirm_v1.json": "c0331161d5116aa5f81c1fb2898e6aaf8eafb48a4dd573de14d5774b74eaafff",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-223850-040796_o3_confirm_control_packet_v1/content_review_sol61_low_verify_confirm_v1.json": "2215303a22a9f65b49a93f9ba57b958fe22807ad0914bb21629fc2ce4084d1f9",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_confirm_plan_v1.json": "72406df85b9ef6febbf96e1daa84f421be67acba0e2785ebef5881ee2aed0993"
+  },
+  "data_sha256": "1f24afb72d474dab44f1b8bb7907a35436df948c4e4043660488e09e13946871",
+  "scope": "Held-out O3 confirmation under frozen o3_confirm_plan_v1; AI content judgments not logical-independence proofs; no Lean",
+  "variants": [
+    "Rplus",
+    "Rctrl",
+    "Rminus",
+    "Rperm"
+  ]
+}

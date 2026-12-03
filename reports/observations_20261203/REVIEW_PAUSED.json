@@ -1,0 +1,41 @@
+{
+  "status": "PAUSED_BY_USER_DO_NOT_RESUME",
+  "requested_at": "2026-12-03T10:30:24.716646+08:00",
+  "reason": "User requested stopping further review and publishing results to an independent branch",
+  "auto_resume": false,
+  "counts": {
+    "expanded_confirm_sealed": {
+      "content_review_luna_high_extension_v2.json": {
+        "reviewed": 208,
+        "complete": false,
+        "decisions": {
+          "ELIGIBLE_CONTROL_CANDIDATE": 187,
+          "REJECT": 21
+        },
+        "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-093534-848899_o3_extension_v2_preparation/expanded_confirm_sealed/content_review_luna_high_extension_v2.json",
+        "sha256": "4fe13282aeda17ccae2eafd98d21217258196fa3ad33f5af047ae93b4119f011"
+      },
+      "content_review_sol61_low_extension_v2.json": {
+        "reviewed": 560,
+        "complete": false,
+        "decisions": {
+          "REJECT": 231,
+          "ELIGIBLE_CONTROL_CANDIDATE": 296,
+          "UNCERTAIN": 33
+        },
+        "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-093534-848899_o3_extension_v2_preparation/expanded_confirm_sealed/content_review_sol61_low_extension_v2.json",
+        "sha256": "e4010fa66d4afd6b528c56e06df314815d488d2afbe3ea24952e7cbd90be7286"
+      }
+    },
+    "expanded_replicate_sealed": {
+      "content_review_luna_high_extension_v2.json": {
+        "reviewed": 0,
+        "complete": false
+      },
+      "content_review_sol61_low_extension_v2.json": {
+        "reviewed": 0,
+        "complete": false
+      }
+    }
+  }
+}

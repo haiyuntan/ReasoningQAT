@@ -1,0 +1,747 @@
+{
+  "results": [
+    {
+      "model": "P0",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_centered_bootstrap": 1.0,
+      "p_conservative_family5": 1,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.6558767030878765,
+        "comb": 0.9054443328076147
+      },
+      "margins": {
+        "balanced": 28.239339724183083,
+        "comb": 18.764490365982056
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P1",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 11.866329304873943,
+      "ci95": [
+        8.305113763175905,
+        15.41735261157155
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 0.515625,
+        "comb": 0.6875
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 4.77488686587111,
+        "comb": 4.808469397270013
+      },
+      "margins": {
+        "balanced": 1.5073382332921028,
+        "comb": 3.8988181799650192
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P2",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 9.380828008055687,
+      "ci95": [
+        8.323580362275242,
+        10.517697978019713
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 0.703125,
+        "comb": 0.421875
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 14.143589989291545,
+        "comb": 14.149880197969194
+      },
+      "margins": {
+        "balanced": 0.054846152663230896,
+        "comb": -0.03917519748210907
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P3",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 6.4672752022743225,
+      "ci95": [
+        5.16468861848116,
+        7.760658194869756
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.6619938915608774,
+        "comb": 0.9861544552201691
+      },
+      "margins": {
+        "balanced": 22.381598994135857,
+        "comb": 19.374024838209152
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P4",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 5.402611285448074,
+      "ci95": [
+        4.156559846922756,
+        6.642962480336427
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.5270094632033467,
+        "comb": 0.7898553125100635
+      },
+      "margins": {
+        "balanced": 21.306501522660255,
+        "comb": 17.234263449907303
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P5",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 5.811965629458427,
+      "ci95": [
+        4.851573454588651,
+        6.816052877157927
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.3139998410917936,
+        "comb": 0.3807931015404259
+      },
+      "margins": {
+        "balanced": 16.606066718697548,
+        "comb": 12.943182989954948
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P6",
+      "phase": "dev",
+      "source_kind": "synthetic-fixture",
+      "groups": 64,
+      "depth_margin_DID": 6.94793364405632,
+      "ci95": [
+        5.653347803652286,
+        8.256661028414964
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.2964223382419972,
+        "comb": 0.44177787103817145
+      },
+      "margins": {
+        "balanced": 21.09205538034439,
+        "comb": 18.565139666199684
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P0",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_centered_bootstrap": 1.0,
+      "p_conservative_family5": 1,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.6386007058957728,
+        "comb": 0.9006638010514859
+      },
+      "margins": {
+        "balanced": 29.87500869178772,
+        "comb": 19.88682084465027
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P1",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 10.448051478385926,
+      "ci95": [
+        9.20928246102333,
+        11.66669915626049
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 0.596,
+        "comb": 0.66
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 4.740052823044272,
+        "comb": 4.818054539137557
+      },
+      "margins": {
+        "balanced": 3.278322368621826,
+        "comb": 3.7381859998703004
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P2",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 9.92107208442688,
+      "ci95": [
+        9.515348411798476,
+        10.320019172668456
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 0.614,
+        "comb": 0.398
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 14.206769898515589,
+        "comb": 14.213800328252782
+      },
+      "margins": {
+        "balanced": 0.0381632080078125,
+        "comb": -0.02895255470275879
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P3",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 6.812287353515625,
+      "ci95": [
+        6.4082557000160225,
+        7.211206809091569
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.6451522487317473,
+        "comb": 0.9730693067558869
+      },
+      "margins": {
+        "balanced": 23.543997396469116,
+        "comb": 20.36809690284729
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P4",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 5.8879911270141605,
+      "ci95": [
+        5.498399458074569,
+        6.271273041009902
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.5156711868762286,
+        "comb": 0.7796183531133141
+      },
+      "margins": {
+        "balanced": 22.522170198440552,
+        "comb": 18.42197347831726
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P5",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 5.956852823257447,
+      "ci95": [
+        5.583517601060867,
+        6.326353909826278
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.31040466086772117,
+        "comb": 0.37388702820349623
+      },
+      "margins": {
+        "balanced": 17.67702195739746,
+        "comb": 13.645686933517457
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P6",
+      "phase": "confirm",
+      "source_kind": "synthetic-fixture",
+      "groups": 500,
+      "depth_margin_DID": 7.905706676483154,
+      "ci95": [
+        7.44109800195694,
+        8.359079379796983
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.29252121994642477,
+        "comb": 0.43886100519692023
+      },
+      "margins": {
+        "balanced": 21.90641282081604,
+        "comb": 19.823931650161743
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P0",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_centered_bootstrap": 1.0,
+      "p_conservative_family5": 1,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.660866528404597,
+        "comb": 0.9136860976483251
+      },
+      "margins": {
+        "balanced": 28.587726726531983,
+        "comb": 19.1309757270813
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P1",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 8.967968999862672,
+      "ci95": [
+        7.323102208900452,
+        10.557531845617293
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 0.648,
+        "comb": 0.664
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 4.773849303758094,
+        "comb": 4.850667382734783
+      },
+      "margins": {
+        "balanced": 4.043693120956421,
+        "comb": 3.5549111213684084
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P2",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 9.364172084808349,
+      "ci95": [
+        8.829332560253143,
+        9.916140428733826
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 0.704,
+        "comb": 0.468
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 14.187382765499866,
+        "comb": 14.193362108462098
+      },
+      "margins": {
+        "balanced": 0.07190850448608399,
+        "comb": -0.02067041015625
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P3",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 6.464497108459472,
+      "ci95": [
+        5.886145402526855,
+        7.065123234558105
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.664938750556278,
+        "comb": 0.9869000300906823
+      },
+      "margins": {
+        "balanced": 22.85243687438965,
+        "comb": 19.86018298339844
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P4",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 5.577515071868897,
+      "ci95": [
+        5.040430243492127,
+        6.1405789133071895
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.5279579163681315,
+        "comb": 0.7925050570549548
+      },
+      "margins": {
+        "balanced": 21.74255660247803,
+        "comb": 17.86332067489624
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P5",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 5.588137504577637,
+      "ci95": [
+        5.101796789646149,
+        6.099087489891052
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.31353977190014964,
+        "comb": 0.3816204990600411
+      },
+      "margins": {
+        "balanced": 16.615380737304687,
+        "comb": 12.746767242431641
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    },
+    {
+      "model": "P6",
+      "phase": "replicate",
+      "source_kind": "synthetic-fixture",
+      "groups": 250,
+      "depth_margin_DID": 7.420120941162109,
+      "ci95": [
+        6.805892491245269,
+        8.054825883769988
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "p_conservative_family5": 0.0004999500049995,
+      "practical_threshold": 0.2,
+      "pair_accuracy": {
+        "balanced": 1.0,
+        "comb": 1.0
+      },
+      "ties": {
+        "balanced": 0,
+        "comb": 0
+      },
+      "reference_macro_nll": {
+        "balanced": 0.2976398701102696,
+        "comb": 0.44485885599210234
+      },
+      "margins": {
+        "balanced": 21.18818338394165,
+        "comb": 19.151553325653076
+      },
+      "P0_low_identifiability": {
+        "balanced": false,
+        "comb": false
+      },
+      "status": "SYNTHETIC_CONTROL_ONLY_NOT_NATURAL_MECHANISM_EVIDENCE"
+    }
+  ],
+  "failed_models": {},
+  "source_kind": "synthetic-fixture",
+  "limits": [
+    "One conjunction family, existing fixed training seeds, synthetic structural type checking only",
+    "No semantic-binding specificity or complete theorem proof conclusion",
+    "Natural AST comparison still lacks common support; synthetic results do not resolve that limitation",
+    "No human-review gate for natural O1 or Rctrl is waived"
+  ]
+}

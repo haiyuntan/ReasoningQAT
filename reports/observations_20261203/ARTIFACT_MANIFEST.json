@@ -1,0 +1,961 @@
+{
+  "snapshot_at": "2026-12-03T10:30:24.716646+08:00",
+  "base_research_commit": "35644d29c6fcdb6aa01f940ba55eecb6c04e06cf",
+  "realprover_commit": "0905a8a3f751e50e110a3bc83998c723c8803070",
+  "artifacts": [
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261130-194827-354570_confirm_binding_analysis_v1/confirm_results.json",
+      "file": "results/o1_confirm/confirm_results.json",
+      "bytes": 8209,
+      "sha256": "2de17cff98176441957e0b00b4ea546ed860e29f2fa3b596d1d4c09f4c866e11"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261130-194827-354570_confirm_binding_analysis_v1/confirm_report.md",
+      "file": "results/o1_confirm/confirm_report.md",
+      "bytes": 1125,
+      "sha256": "19809183a241432a033c8bccb61547011cf6b4138fca790055969c12666ec240"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-190020-183925_replicate_binding_analysis_v1/replicate_results.json",
+      "file": "results/o1_replicate/replicate_results.json",
+      "bytes": 7955,
+      "sha256": "f2397d2d44f218f15a659dc72b6c9e9b91739128faef0af2ee456adefe229fc9"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-190020-183925_replicate_binding_analysis_v1/replicate_report.md",
+      "file": "results/o1_replicate/replicate_report.md",
+      "bytes": 1108,
+      "sha256": "247254df1f4f563eebedd0beb530b4295509999f7645659afd56993d82a7eb32"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-145318-100803_o2_equal_energy_analysis_v1/o2_equal_energy_results.json",
+      "file": "results/o2_equal_energy/o2_equal_energy_results.json",
+      "bytes": 22901,
+      "sha256": "4e20f8839f73b50b8648c4b7372b1c55a01f355866874c09b21928e50093fcb3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-145318-100803_o2_equal_energy_analysis_v1/o2_equal_energy_report.md",
+      "file": "results/o2_equal_energy/o2_equal_energy_report.md",
+      "bytes": 1392,
+      "sha256": "3fdf19d9aa2400e1efa87fc24a541074efe9c6e512429ce438d3c671f91cd5af"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-221108-674955_o3_controls_analysis_v1/o3_results.json",
+      "file": "results/o3_dev/o3_results.json",
+      "bytes": 9729,
+      "sha256": "e8dd72b21ce99034674cd2db930f7ce4dc3a7ec280060236b5dd12ccccbc3ef4"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-221108-674955_o3_controls_analysis_v1/o3_report.md",
+      "file": "results/o3_dev/o3_report.md",
+      "bytes": 1114,
+      "sha256": "4b4a05b709c72e12c2d0cdf58b67a48039d0779babcf4e6f7032bb9a3691cc8f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-142754-624808_o3_confirm_controls_score_v1/o3_results.json",
+      "file": "results/o3_confirm/o3_results.json",
+      "bytes": 9828,
+      "sha256": "1832f2f2564d5d2b02d6979bbef55383ec22163c4971f006aa7dd20305aaa354"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-142754-624808_o3_confirm_controls_score_v1/o3_report.md",
+      "file": "results/o3_confirm/o3_report.md",
+      "bytes": 1191,
+      "sha256": "1f31083ad7888586ebb478edf83585cff5dd9344e3b646f70b1c20792af240a5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-142754-624808_o3_confirm_controls_score_v1/protocol.json",
+      "file": "results/o3_confirm/protocol.json",
+      "bytes": 1293,
+      "sha256": "43f126e87668b8732eb996c7c0c67edf7fda4956e2e71e48e01d3f02d7235728"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-142754-624808_o3_confirm_controls_score_v1/status.json",
+      "file": "results/o3_confirm/status.json",
+      "bytes": 904,
+      "sha256": "083ae76ba619851e40b9d12e7597e1cfae5e22013d05000628d51acd8371bbf6"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-220940-518474_o3_replicate_controls_score_v1/o3_results.json",
+      "file": "results/o3_replicate/o3_results.json",
+      "bytes": 9829,
+      "sha256": "4603bf81c54b4d4bf8729fd53a39f6acef857ecc20a91da6aab3e65c6840c68b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-220940-518474_o3_replicate_controls_score_v1/o3_report.md",
+      "file": "results/o3_replicate/o3_report.md",
+      "bytes": 1195,
+      "sha256": "e48f713e1014fd139baeb49dfef952afc3876804cfda402d398f58c68d0416ae"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-220940-518474_o3_replicate_controls_score_v1/protocol.json",
+      "file": "results/o3_replicate/protocol.json",
+      "bytes": 1868,
+      "sha256": "f6073c01edb67eb0689886991d79631c8e29396efe67591a6146938aaf68fe17"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-220940-518474_o3_replicate_controls_score_v1/status.json",
+      "file": "results/o3_replicate/status.json",
+      "bytes": 920,
+      "sha256": "4fc31444dcf7cfdc674c38984fbb19905a6e9c636ea160c42d0a566b31700aff"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/nameonly_results.json",
+      "file": "results/o3_nameonly_dev/nameonly_results.json",
+      "bytes": 4681,
+      "sha256": "f3d58e24323a39e1b0150275fff4e37687cb4d352249f4ad1d0fc75bad461c86"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/nameonly_report.md",
+      "file": "results/o3_nameonly_dev/nameonly_report.md",
+      "bytes": 655,
+      "sha256": "b08bcd22232306ff594f6a550b645f47426006528bec157c106f865e0c43e3c1"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/nameonly_protocol.json",
+      "file": "results/o3_nameonly_dev/nameonly_protocol.json",
+      "bytes": 946,
+      "sha256": "b2aca492a315e9217b8e207b35d4897dd3ef0fdae4f89a536ba170581bbaa571"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-191024-686320_o3_nameonly_models_v1/status.json",
+      "file": "results/o3_nameonly_dev/status.json",
+      "bytes": 234,
+      "sha256": "857a9be8bd4eec8bd4df49b17b36721ed1f4fd21ce36fe626a4826a561997fbf"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-234144-557264_o3_nameonly_replicate_v1/nameonly_results.json",
+      "file": "results/o3_nameonly_replicate/nameonly_results.json",
+      "bytes": 4819,
+      "sha256": "3295514e9d68aef6328e5985b560f3d2fe185a7f19b88bc5436146fe9717890d"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-234144-557264_o3_nameonly_replicate_v1/nameonly_report.md",
+      "file": "results/o3_nameonly_replicate/nameonly_report.md",
+      "bytes": 664,
+      "sha256": "f94f6c788460ecabbc70a95f741391967ce9366bc81c6043c2011296fcc76860"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-234144-557264_o3_nameonly_replicate_v1/nameonly_protocol.json",
+      "file": "results/o3_nameonly_replicate/nameonly_protocol.json",
+      "bytes": 998,
+      "sha256": "4a6a1e04f35bdcba578a8b16d6e03f89da9d4af3724c4601f09a9426c967fe78"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-234144-557264_o3_nameonly_replicate_v1/status.json",
+      "file": "results/o3_nameonly_replicate/status.json",
+      "bytes": 262,
+      "sha256": "c20e53488b7b763dcc6e5b33485ae922e7790ad71da98567d6b64e4df3a3dd96"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-190856-795937_observation_followup/composition_results.json",
+      "file": "results/o4_synthetic/composition_results.json",
+      "bytes": 19372,
+      "sha256": "3a6de0221cbaf4ca328ca023744bff73821e0339091213ee63bc22f6190611eb"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-190856-795937_observation_followup/composition_protocol.json",
+      "file": "results/o4_synthetic/composition_protocol.json",
+      "bytes": 3153,
+      "sha256": "364dddda71fbabb3c85835fd52017a6554b46b46a1bc58341948793de137a6f9"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-190856-795937_observation_followup/matched_span_results.json",
+      "file": "results/o4_synthetic/matched_span_results.json",
+      "bytes": 9911,
+      "sha256": "96718e9e787834b8425d44cd2521d1779750300ecf6b19eb759ad5c60f3a46f3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/analysis_o4_confidence_328136/results.json",
+      "file": "results/o4_scale_posthoc/results.json",
+      "bytes": 18446,
+      "sha256": "87a53c1d92ae2007377077ee226241f752814ba261bf8dd63d94538232c72fca"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-161009-094753_observation_remaining_preparation_v1/common_support_results.json",
+      "file": "results/capability_comparator/common_support_results.json",
+      "bytes": 83050,
+      "sha256": "072b93f51242c59c7e02d1f0856eff4f134c013f21d2ca7e86f72532dfbb9b07"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-161009-094753_observation_remaining_preparation_v1/common_support_report.md",
+      "file": "results/capability_comparator/common_support_report.md",
+      "bytes": 709,
+      "sha256": "b3f48e557c3064784c6261f5ab548919041889e4b857e13e674fa31b995d14a3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-092425-847270_o3_o4_remaining_capacity_v1/capacity_report.json",
+      "file": "results/capacity/capacity_report.json",
+      "bytes": 2645,
+      "sha256": "d85b61757a600b6d2d3f429db664ed84bed5f37f7f1fc4c13eb4ed0a6343cc8d"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-092425-847270_o3_o4_remaining_capacity_v1/status.json",
+      "file": "results/capacity/status.json",
+      "bytes": 62,
+      "sha256": "b6ec27108b125adf0a1b40eab1f6f5f67059f57a0f0b448e791675ffe6bea950"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-093534-848899_o3_extension_v2_preparation/status.json",
+      "file": "results/extension_preparation/status.json",
+      "bytes": 1576,
+      "sha256": "eb1633c185809f10442576e0919b0d231aa1d9dd1acf335a40f0c2cba65138f6"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/results.json",
+      "file": "results/o0_confirm/results.json",
+      "bytes": 5104,
+      "sha256": "5d08cc103d3b2850ebc13d6f4f8e0a7b297e45170f75d86f5c39f449bac06a96"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/models.csv",
+      "file": "results/o0_confirm/models.csv",
+      "bytes": 1370,
+      "sha256": "bb69e5d8d12c37b2ebe774217b4ab658de76b3bd7de821bbc416a22502f451d5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/strata.csv",
+      "file": "results/o0_confirm/strata.csv",
+      "bytes": 6535,
+      "sha256": "9943ee907a6a2084b2743be9fae7588d7bfece36d44d7c8a7b2930d630ea3ba8"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/observation_report.md",
+      "file": "results/o0_confirm/observation_report.md",
+      "bytes": 1583,
+      "sha256": "7db2a35fd5c3157f2efb568d57291d691fed354551922f26e2d22f67ff37ac91"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/family_delta.png",
+      "file": "results/o0_confirm/family_delta.png",
+      "bytes": 58838,
+      "sha256": "f164376b0610224e234041ef77476b34ad3bcbfb1dfa596af51a0ad3e635878b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/qat_delta.png",
+      "file": "results/o0_confirm/qat_delta.png",
+      "bytes": 31341,
+      "sha256": "3b3d113626db85915964fa6a183221c7512a17f32aaaa8a73dbcaa9acf326226"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/natural_lengths.png",
+      "file": "results/o0_confirm/natural_lengths.png",
+      "bytes": 34925,
+      "sha256": "7a0e94403ff9294ec28602b925ba032b523df822bc615e5c4aa905f4532d847e"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/confirm/summary/nll_delta.png",
+      "file": "results/o0_confirm/nll_delta.png",
+      "bytes": 41981,
+      "sha256": "01539cd811a9753f4d0a62e91a40d1776a998395bcce5d830a6d21985897407c"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/results.json",
+      "file": "results/o0_replicate/results.json",
+      "bytes": 5097,
+      "sha256": "ee8e5a991071d329ec05d593a7a2143ba5708d6fede3970202ffbe3433c1aa4e"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/models.csv",
+      "file": "results/o0_replicate/models.csv",
+      "bytes": 1363,
+      "sha256": "e681f9187dc8c58f245aa1c03860c131630aae555b91d88c9c7941729bfad038"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/strata.csv",
+      "file": "results/o0_replicate/strata.csv",
+      "bytes": 6499,
+      "sha256": "79834faf42fc4e43e7ddae9a713825112aba6780261b8f824be8ffa5d3b77d4a"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/observation_report.md",
+      "file": "results/o0_replicate/observation_report.md",
+      "bytes": 1585,
+      "sha256": "1da8a3075f910d56b34840ea1e361f7cf81ebd637a7865a04c5d17af6944967b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/family_delta.png",
+      "file": "results/o0_replicate/family_delta.png",
+      "bytes": 62876,
+      "sha256": "c78e8a3e4064fdc4c3d35f0a0ddef2397fe5d59cf7f1cb38647bd5c35ec1035f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/qat_delta.png",
+      "file": "results/o0_replicate/qat_delta.png",
+      "bytes": 32343,
+      "sha256": "0f4289e41d2f0823e74fec1798e4bd5ef0ab79fcf9db433039a2d925223ba085"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/natural_lengths.png",
+      "file": "results/o0_replicate/natural_lengths.png",
+      "bytes": 35005,
+      "sha256": "d4c1f3cf348e4b1b7ade0f023b2e2535c926d249e748ee7be78e45a41329be25"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-153019-642087_observation_confirm/replicate/summary/nll_delta.png",
+      "file": "results/o0_replicate/nll_delta.png",
+      "bytes": 42465,
+      "sha256": "4b86c190686d28d4d8626e2e11c9a84e6613230e90c1c66c4ee7748b575766f7"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/REALProver_P0-P6_Observation_Only_SOP.md",
+      "file": "protocols/original_observation_sop.md",
+      "bytes": 22033,
+      "sha256": "bec3bc6e52ef275ab46a74524de52cf306df16323e2f9dc80556a557a9b6d4f7"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/confirm_plan_v1.json",
+      "file": "protocols/confirm_plan_v1.json",
+      "bytes": 2536,
+      "sha256": "cff818171a8b897f143ee8988388758ba936ba1427a82cc61502878a7fe3c418"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/replicate_plan_v1.json",
+      "file": "protocols/replicate_plan_v1.json",
+      "bytes": 2100,
+      "sha256": "c5d6b2bcecac863361f3735cf346441043e254691a5cf0e3714cc49124782a97"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_nameonly_dev_models_plan_v1.json",
+      "file": "protocols/o3_nameonly_dev_models_plan_v1.json",
+      "bytes": 946,
+      "sha256": "b9db03ef39a07c4a93e564b78fee7b0b12d68716708e0e48fc013f428efcb18e"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/lemma_selection_expanded_dev_plan_v1.json",
+      "file": "protocols/lemma_selection_expanded_dev_plan_v1.json",
+      "bytes": 1146,
+      "sha256": "65fde032f0fee2bc36a8a85bef769534bb67017c7f102c395d65fb15d89ff348"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/lemma_selection_dev_plan_v1.json",
+      "file": "protocols/lemma_selection_dev_plan_v1.json",
+      "bytes": 1531,
+      "sha256": "b7446c49f81734ac6c1bb27c5189b7b9bee591d84a40410824b533e97502082a"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_replicate_plan_v1.json",
+      "file": "protocols/o3_replicate_plan_v1.json",
+      "bytes": 1762,
+      "sha256": "de2c1105634c600759946a6d681c04815fb600df3252b9f6dbddfb1e5e9909c6"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_confirm_plan_v1.json",
+      "file": "protocols/o3_confirm_plan_v1.json",
+      "bytes": 1628,
+      "sha256": "72406df85b9ef6febbf96e1daa84f421be67acba0e2785ebef5881ee2aed0993"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_extension_v2_plan.json",
+      "file": "protocols/o3_extension_v2_plan.json",
+      "bytes": 1714,
+      "sha256": "acbd12f0ed208d97695e4c21eee767e64607c0079f81ac01efe33a18672652fb"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/manifests/checkpoints.json",
+      "file": "protocols/checkpoints.json",
+      "bytes": 75837,
+      "sha256": "238152a08dd2d4d0e5399070cadc432f5ee72d132d0b1be954edf39e83dcf893"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/manifests/observation_protocol.json",
+      "file": "protocols/observation_protocol.json",
+      "bytes": 6476,
+      "sha256": "93b77d87dd5300c7b9508eae9c7c03d43a3cb1be6a51c376f367bba4e981faf9"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/freeze_o0.py",
+      "file": "code/observation_scripts/freeze_o0.py",
+      "bytes": 4237,
+      "sha256": "053698408010ee7e214b81751d2dae7ec3583978a83f95c992cd4c7ef1f96166"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/summarize_o0.py",
+      "file": "code/observation_scripts/summarize_o0.py",
+      "bytes": 6849,
+      "sha256": "a00573b2e051d6af4904e8540bcc0e3422836356436a1e41e018cbf8f6e295dc"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/extension_rules.py",
+      "file": "code/observation_scripts/extension_rules.py",
+      "bytes": 4873,
+      "sha256": "9cfadd0257c6a2489f0fd6b15d8a2ee0e8e9fab20f9ef7281a8a41d91a13865c"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/build_expanded_binding_v2.py",
+      "file": "code/observation_scripts/build_expanded_binding_v2.py",
+      "bytes": 9213,
+      "sha256": "34a40faa87fb31a66b8b46212d65dced132310392ad7fd67c545bcfe31019ce9"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_confirm_reviews_v1.py",
+      "file": "code/observation_scripts/prepare_confirm_reviews_v1.py",
+      "bytes": 3410,
+      "sha256": "283c989ddd49c66865ea3d759e1d018df37a03477cee1ef7984d3c14f66156de"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/check_confirm_review_completion.py",
+      "file": "code/observation_scripts/check_confirm_review_completion.py",
+      "bytes": 1645,
+      "sha256": "11311ab6df725bc7b672d87770e675496a7a8eddc8584a479f581f6484096f9a"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_expanded_o3_o4_dev_v1.py",
+      "file": "code/observation_scripts/audit_expanded_o3_o4_dev_v1.py",
+      "bytes": 4133,
+      "sha256": "dacdee3fdb2b4ab465be9ad062b1261c2059fb3196f047d9349ec1d31b86da3b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_confirm_control_packet_v1.py",
+      "file": "code/observation_scripts/prepare_o3_confirm_control_packet_v1.py",
+      "bytes": 4130,
+      "sha256": "250b5818f705daa44ace7854f07dda1b40c324418abf719353cd96fa20f57b64"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/gate_o3_confirm_controls_v1.py",
+      "file": "code/observation_scripts/gate_o3_confirm_controls_v1.py",
+      "bytes": 5347,
+      "sha256": "bc0bb1d4e07d40efe02f267fdbb1ae0817ee32c3c9a0a385d315a556b3e361d7"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_nameonly_replicate_v1.py",
+      "file": "code/observation_scripts/prepare_o3_nameonly_replicate_v1.py",
+      "bytes": 3826,
+      "sha256": "525386236be49d379448e0d4de489944a0dbe967149e909870a4bc0fe23799f3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_o3_nameonly_replicate_v1.py",
+      "file": "code/observation_scripts/analyze_o3_nameonly_replicate_v1.py",
+      "bytes": 2663,
+      "sha256": "5c54669fd93b27c37d42300447c7fd335bf7bac4464b6e5b2b272ee71e0fb3ac"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/diagnose_ptq.py",
+      "file": "code/observation_scripts/diagnose_ptq.py",
+      "bytes": 3677,
+      "sha256": "9cabcf2f34ac1ec346808e3d929fc4e31d3f5b28680209daba11048b789e2228"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_extensions.py",
+      "file": "code/observation_scripts/prepare_extensions.py",
+      "bytes": 10669,
+      "sha256": "765c3f2424e80f095ceef62d240ecaaa8b2211130608118f693b123fe6625d6b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/build_composition_control.py",
+      "file": "code/observation_scripts/build_composition_control.py",
+      "bytes": 6265,
+      "sha256": "6b466cd75caf22048e1bdae8155e5f6e352f5b03c86dedaa9a2087c0748768ef"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_retrieval_controls.py",
+      "file": "code/observation_scripts/audit_retrieval_controls.py",
+      "bytes": 3762,
+      "sha256": "9d710e97f094ff316c2ec87f02d50ac270ade87e952999f8bb8393713d260c79"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/compare_review_models_v1.py",
+      "file": "code/observation_scripts/compare_review_models_v1.py",
+      "bytes": 4097,
+      "sha256": "74cf31db0a873e06864c40128290b1a3a4a79d9f23606d400bf1f1bf4ed89147"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_replicate_binding_v1.py",
+      "file": "code/observation_scripts/analyze_replicate_binding_v1.py",
+      "bytes": 4453,
+      "sha256": "47d832d640ced910b9e85986ef29a92b6b9ae691b6686d0589fb75d7b60b83cf"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_lemma_selection_dev_v1.py",
+      "file": "code/observation_scripts/score_lemma_selection_dev_v1.py",
+      "bytes": 6326,
+      "sha256": "7d1b9620e14cb8961b51d572a161b3da9aa49f3b1546c32bd24ff0c6f55f0cf0"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_o3_replicate_controls_v1.py",
+      "file": "code/observation_scripts/analyze_o3_replicate_controls_v1.py",
+      "bytes": 3702,
+      "sha256": "5d677fedc4da68db4ad93fd963336ddfeb078428070dc31ea9a68045d629a499"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_data.py",
+      "file": "code/observation_scripts/audit_data.py",
+      "bytes": 6825,
+      "sha256": "eedf02679245656564defb3fc5207653dab3ecc70133bb2785a9cf28080725b9"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_extensions.py",
+      "file": "code/observation_scripts/score_extensions.py",
+      "bytes": 3505,
+      "sha256": "893c98370bca84361b7e1ea93757274e0553fc0ff33a1d96aa905d875886eb56"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/rescale_composition_scores.py",
+      "file": "code/observation_scripts/rescale_composition_scores.py",
+      "bytes": 3135,
+      "sha256": "2604e4ee04877aae6892cf1736708952490d12076ad061a0a479fc67f5f8ca79"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_control_packet_v2.py",
+      "file": "code/observation_scripts/prepare_o3_control_packet_v2.py",
+      "bytes": 3896,
+      "sha256": "0e0d3a9172b90378ef446cf3a8f0d965445bbd9f827d01f5e5792b04b1a6291e"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/gate_o3_controls_v1.py",
+      "file": "code/observation_scripts/gate_o3_controls_v1.py",
+      "bytes": 4699,
+      "sha256": "22a93afcd4db3482dfe9c206628d0398850c82240d4668b022fb73df2b4aa5b0"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_lemma_selection_dev_v1.py",
+      "file": "code/observation_scripts/prepare_lemma_selection_dev_v1.py",
+      "bytes": 4263,
+      "sha256": "22a70c62b51018d28e83b2a6fdb10a8a2c02240d494314cf0b2f79d57b716d29"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/select_lemma_expanded_review_v1.py",
+      "file": "code/observation_scripts/select_lemma_expanded_review_v1.py",
+      "bytes": 2941,
+      "sha256": "6b7660226c7db3ebf6cff0e747d7e55ef633792f1430d61cea0ca96d0b1bc024"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_o3_nameonly_dev_v1.py",
+      "file": "code/observation_scripts/score_o3_nameonly_dev_v1.py",
+      "bytes": 2539,
+      "sha256": "aa81f2db96f983b400573bb3389d3d94ccefd0f4715686f0561486bffe589234"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_dev_analysis.py",
+      "file": "code/observation_scripts/prepare_dev_analysis.py",
+      "bytes": 1818,
+      "sha256": "764030eb714dee92a31e7c388ee7ae50ae3fe90d26593c2ec47dddcedbd82f5b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_o3_controls_v1.py",
+      "file": "code/observation_scripts/score_o3_controls_v1.py",
+      "bytes": 2466,
+      "sha256": "83198b1c89ef4128e11d1a0651fbb4f63193dc753b0bc97c07445996913d40a3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_o3_confirm_controls_v1.py",
+      "file": "code/observation_scripts/analyze_o3_confirm_controls_v1.py",
+      "bytes": 3694,
+      "sha256": "9f7eb2d6a62acd7a557011234123fe168f882ec123ee95183dd4830f9b8deea3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_lemma_selection_expanded_dev_v1.py",
+      "file": "code/observation_scripts/prepare_lemma_selection_expanded_dev_v1.py",
+      "bytes": 4804,
+      "sha256": "cfec0c421ac2b3ffa79034eeafc13dd80a3af2067be1dddfd1a022c8d6f8270f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_lemma_expanded_common_support_v1.py",
+      "file": "code/observation_scripts/analyze_lemma_expanded_common_support_v1.py",
+      "bytes": 5885,
+      "sha256": "06cf7ee7535f0a59a0af31ace52bf8110db8d9ae768a75e0edfa6b9d379c4dd5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_observation_remaining_v2.py",
+      "file": "code/observation_scripts/prepare_observation_remaining_v2.py",
+      "bytes": 4326,
+      "sha256": "02f999871834a823853831064393b9d692b8a21cf10b2263dad337c151753e8c"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_o3_o4_remaining_capacity_v1.py",
+      "file": "code/observation_scripts/audit_o3_o4_remaining_capacity_v1.py",
+      "bytes": 5147,
+      "sha256": "8e9556041d2912a35da26a0004547aced2c4b2878b3c097027697619baf2cc84"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_extension_v2.py",
+      "file": "code/observation_scripts/prepare_o3_extension_v2.py",
+      "bytes": 4562,
+      "sha256": "614f79080d552e11cc4bf3bdac4c93a192696eb5f8337f442ada72d2d3e5377b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_checkpoints.py",
+      "file": "code/observation_scripts/audit_checkpoints.py",
+      "bytes": 4455,
+      "sha256": "142cc7d174a29d38d9380d8c0a8334014cfd95478704a0b1442a75a92af93f01"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_tokenizers.py",
+      "file": "code/observation_scripts/audit_tokenizers.py",
+      "bytes": 3474,
+      "sha256": "e0230cd78d316d5feb01048b4b9e94e82891181cf1f14ea0c4bbe033f96aaa83"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/summarize_natural_binding.py",
+      "file": "code/observation_scripts/summarize_natural_binding.py",
+      "bytes": 6165,
+      "sha256": "6e69bd744e95c80945db244684d8084e3ac78231bbe491a616c441dc4527b35c"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/build_replicate_binding_v1.py",
+      "file": "code/observation_scripts/build_replicate_binding_v1.py",
+      "bytes": 8937,
+      "sha256": "dcbc3d65bff1ae965a8a73c1b9b1d5cfe970458a03936e5fe69a7490ba25c8cd"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/verify_lineage.py",
+      "file": "code/observation_scripts/verify_lineage.py",
+      "bytes": 1260,
+      "sha256": "8bd00b206fe886289f3e7b5330d7b1649f95d3cecf6d9d53e44c6917d224466d"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/observe_dev.py",
+      "file": "code/observation_scripts/observe_dev.py",
+      "bytes": 8987,
+      "sha256": "10f985a54106915bd06f6590864eba34e49569c07e2f1b6b805501c5249e0f65"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/expanded_review_batch2.py",
+      "file": "code/observation_scripts/expanded_review_batch2.py",
+      "bytes": 3317,
+      "sha256": "28a822f9402112370e985f57ceb2815d2e4cbe9ea94e5715cc5ad631a9834c57"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_confirm_binding_v1.py",
+      "file": "code/observation_scripts/analyze_confirm_binding_v1.py",
+      "bytes": 4432,
+      "sha256": "8a3c8ba8c28890386c19ba0c11b023162999d07a695448d1f2b8609f6d6098d2"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_o3_confirm_controls_v1.py",
+      "file": "code/observation_scripts/score_o3_confirm_controls_v1.py",
+      "bytes": 2487,
+      "sha256": "79fe4b0af6035ea45f58f6c1cb32a540079fcb6b6dc267774f42bbb4f3df3af2"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_o2_equal_energy_v1.py",
+      "file": "code/observation_scripts/analyze_o2_equal_energy_v1.py",
+      "bytes": 4000,
+      "sha256": "4043f5763a5d68715af03a627ead73faf9c3a307de6d7bc064bc3231071743fa"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_observation_remaining_v1.py",
+      "file": "code/observation_scripts/prepare_observation_remaining_v1.py",
+      "bytes": 3732,
+      "sha256": "851c7ba7492eebf8fc35fa550043735ba7694a37f6ebe65eaff9187e25bd9413"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_replicate_candidates_v1.py",
+      "file": "code/observation_scripts/prepare_o3_replicate_candidates_v1.py",
+      "bytes": 4398,
+      "sha256": "94ae4316039304e754ff9d7ba36289249009fc8dfabaf03d079c0b0d031c4871"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/summarize_extensions.py",
+      "file": "code/observation_scripts/summarize_extensions.py",
+      "bytes": 5166,
+      "sha256": "0213b3f90d18559b2bcb5c524f9e708e33551fcff602eaca522561403600e211"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_composition_control.py",
+      "file": "code/observation_scripts/score_composition_control.py",
+      "bytes": 4428,
+      "sha256": "96e7b8bc22b70804a4b502ab54c29507c40282414f70fd2f16408a097b256e4f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/matched_spans_and_reviews.py",
+      "file": "code/observation_scripts/matched_spans_and_reviews.py",
+      "bytes": 7088,
+      "sha256": "92fa3e095b48b42ad023221b4e464a902f3d83ea527687f8dd1fec59698c9d23"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/summarize_composition_control.py",
+      "file": "code/observation_scripts/summarize_composition_control.py",
+      "bytes": 4858,
+      "sha256": "4ce8faebc6943132aae8b02f341dadd98ea32ed56e3de204114342ea4b8f2470"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/build_natural_binding.py",
+      "file": "code/observation_scripts/build_natural_binding.py",
+      "bytes": 7025,
+      "sha256": "b6e6cb524e2f37766e331fa341d919b51ad895e44da550524b7ea43d53d22953"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/expanded_census_v2.py",
+      "file": "code/observation_scripts/expanded_census_v2.py",
+      "bytes": 10380,
+      "sha256": "46c775ca9103c107a670f106c3f0335082e73c1302b3814883ae5c116385b672"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_confirm_candidates_v1.py",
+      "file": "code/observation_scripts/prepare_o3_confirm_candidates_v1.py",
+      "bytes": 4392,
+      "sha256": "2992d077b407ad2108d5329df39eb0512cb217e797b24a859c72384672923f64"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/gate_o3_replicate_controls_v1.py",
+      "file": "code/observation_scripts/gate_o3_replicate_controls_v1.py",
+      "bytes": 6553,
+      "sha256": "3e5b67599784b8b47c3bed181113f2689a2827156462758a4b3881d7655e1e13"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_o3_replicate_controls_v1.py",
+      "file": "code/observation_scripts/score_o3_replicate_controls_v1.py",
+      "bytes": 2493,
+      "sha256": "c993d22ccd2ffaa2b09d76a0d834a38cb016262d5dda530808c1dd0a500071e1"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_pilot.py",
+      "file": "code/observation_scripts/score_pilot.py",
+      "bytes": 9493,
+      "sha256": "6ff34b832128f4840a7e385993161a8b10bbb653bb5a981760e3750b8a09addf"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/review_dev.py",
+      "file": "code/observation_scripts/review_dev.py",
+      "bytes": 2598,
+      "sha256": "9b284dadfc08b0decf652790a5b4c3c4c2b39f3728b67835169023f50e9cf1f3"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_natural_binding.py",
+      "file": "code/observation_scripts/score_natural_binding.py",
+      "bytes": 2754,
+      "sha256": "297d187ed300ac1cb53bf2634c9258ea002d65c0102d23c71c38d0ed59896a43"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_replicate_reviews_v1.py",
+      "file": "code/observation_scripts/prepare_replicate_reviews_v1.py",
+      "bytes": 3415,
+      "sha256": "95da116ea86a9e9648587c29f886d50a084d0d73aefed5d4df2da4be3905f754"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_o3_controls_v1.py",
+      "file": "code/observation_scripts/analyze_o3_controls_v1.py",
+      "bytes": 3545,
+      "sha256": "d0e40e34a844dab925dd18601ae43c5035b5c2cfd9d16231871971a5b7a5447d"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_lemma_common_support_v1.py",
+      "file": "code/observation_scripts/analyze_lemma_common_support_v1.py",
+      "bytes": 5901,
+      "sha256": "55095c3af47adf6500dcb2a1f076a0f43476f68e69567b94757cf49990439e63"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_lemma_selection_expanded_dev_v1.py",
+      "file": "code/observation_scripts/score_lemma_selection_expanded_dev_v1.py",
+      "bytes": 6359,
+      "sha256": "a58ebbff4f4dc86a0d64ef85b07e1ed3320b4ddd44d933620f7670815dbff525"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_o3_nameonly_models_v1.py",
+      "file": "code/observation_scripts/score_o3_nameonly_models_v1.py",
+      "bytes": 2545,
+      "sha256": "93b751371b847d86f6eeca00ccfb139b11768c05300ce29ca2f599380e1ea9c5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/analyze_o3_nameonly_models_v1.py",
+      "file": "code/observation_scripts/analyze_o3_nameonly_models_v1.py",
+      "bytes": 3073,
+      "sha256": "12cbab4b5138eeee8d36276f3d6803e77fd76a8594d1d904c9d7d4b8d6a67324"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_replicate_control_packet_v1.py",
+      "file": "code/observation_scripts/prepare_o3_replicate_control_packet_v1.py",
+      "bytes": 4101,
+      "sha256": "437e61802bef801d9f44d6d83d8b059e551470124d8c7531e1e2eb850e6b31a6"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_o3_nameonly_replicate_v1.py",
+      "file": "code/observation_scripts/score_o3_nameonly_replicate_v1.py",
+      "bytes": 3008,
+      "sha256": "52c902e4bc69dcadefddc20c8fab4c5e34eb20b606417113f55a4e8a2bf655e8"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_controls_analysis_v1.sbatch",
+      "file": "code/cluster/o3_controls_analysis_v1.sbatch",
+      "bytes": 380,
+      "sha256": "b435d3ad80b213dfa105e31d18cbe844d88092b704235943ced0f1604a11bb22"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/submit_o3_confirm_chain_v1.py",
+      "file": "code/cluster/submit_o3_confirm_chain_v1.py",
+      "bytes": 1178,
+      "sha256": "658f8a5344bb2a4c5ca7c89ee32c66b1e063bc81d335bc25a7bec08144ac3c3f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/submit_o3_replicate_chain_v1.py",
+      "file": "code/cluster/submit_o3_replicate_chain_v1.py",
+      "bytes": 1182,
+      "sha256": "a8a6ce3d14a3cf21e697cc091b5351aced90aa86e3a7f013bc7583abdff84067"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_extension_v2_preparation.sbatch",
+      "file": "code/cluster/o3_extension_v2_preparation.sbatch",
+      "bytes": 423,
+      "sha256": "5f7f5deadfc3ddd909653e63fc950626d89602587621c40514c8598638641378"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_controls_score_v1.sbatch",
+      "file": "code/cluster/o3_controls_score_v1.sbatch",
+      "bytes": 409,
+      "sha256": "8a212aa3eb5228698bd795512765a439db88e68f0512b800907235762ac497a2"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_confirm_controls_gate_v1.sbatch",
+      "file": "code/cluster/o3_confirm_controls_gate_v1.sbatch",
+      "bytes": 435,
+      "sha256": "c99bb3e5bf592e8d7bb9607266b1209ce307a9cda03c3b6cd14d28f99b173133"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/lemma_selection_dev_score_v1.sbatch",
+      "file": "code/cluster/lemma_selection_dev_score_v1.sbatch",
+      "bytes": 425,
+      "sha256": "b3927c10d300a92ac4186653388a29e57324874c3e426d5561b0453340335992"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_nameonly_models_v1.sbatch",
+      "file": "code/cluster/o3_nameonly_models_v1.sbatch",
+      "bytes": 408,
+      "sha256": "f8372c8f166b0e61e5726bf40d6d2cbd12b32bd1c74370bc0e075be0a57f222b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_controls_gate_v1.sbatch",
+      "file": "code/cluster/o3_controls_gate_v1.sbatch",
+      "bytes": 419,
+      "sha256": "a51d2512bb32b4a6c622387124104063c939cb9d2fe3de370a9bb73e5a223d6e"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_confirm_controls_score_v1.sbatch",
+      "file": "code/cluster/o3_confirm_controls_score_v1.sbatch",
+      "bytes": 425,
+      "sha256": "6cda7d0a92cd134e8b3df22df6562b256a85758b644f3dd050b111c66df50356"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_nameonly_dev_p0_v1.sbatch",
+      "file": "code/cluster/o3_nameonly_dev_p0_v1.sbatch",
+      "bytes": 407,
+      "sha256": "e8b6ab672d18428e070d0b21cf821abc4587aba874581897472860cf6841d67a"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_replicate_controls_score_v1.sbatch",
+      "file": "code/cluster/o3_replicate_controls_score_v1.sbatch",
+      "bytes": 429,
+      "sha256": "315953a5a0e942a83475c0bedc30311cab17dcb09f49fdff6aca58d11adfec35"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_controls_score_v1.py",
+      "file": "code/cluster/o3_controls_score_v1.py",
+      "bytes": 1993,
+      "sha256": "7207a4f7b0ad197c837979df25a7c91f3bc8f5e27da63c4c31db5bce67f5829e"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_confirm_control_packet_v1.sbatch",
+      "file": "code/cluster/o3_confirm_control_packet_v1.sbatch",
+      "bytes": 446,
+      "sha256": "54e759143e8b205a4f28f5b15ec4024d0226cd7071ae884c6a563e7935fc0ffd"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/lemma_selection_expanded_dev_preparation_v1.sbatch",
+      "file": "code/cluster/lemma_selection_expanded_dev_preparation_v1.sbatch",
+      "bytes": 439,
+      "sha256": "cd6b8048c81974a63c17fe60c7d4be609e5fd46a4a0c9d9d53ed3b5cc2725dea"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/lemma_expanded_review_packet_v1.sbatch",
+      "file": "code/cluster/lemma_expanded_review_packet_v1.sbatch",
+      "bytes": 392,
+      "sha256": "9b65b88ac72870131a013fc5741bcde162a494cb18b75b91bbe23ec8ca6efb59"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_nameonly_dev_p0_v1.py",
+      "file": "code/cluster/o3_nameonly_dev_p0_v1.py",
+      "bytes": 2483,
+      "sha256": "3375bbe1632e33d61ed15823deba85a0c276142db7bde8ac3b82fdf608ccc6bf"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_replicate_preparation_v1.sbatch",
+      "file": "code/cluster/o3_replicate_preparation_v1.sbatch",
+      "bytes": 528,
+      "sha256": "2728e77a167e48e997fcfb01791ee1162e0162e225b2e31632c4c5b797f83900"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_replicate_controls_gate_v1.sbatch",
+      "file": "code/cluster/o3_replicate_controls_gate_v1.sbatch",
+      "bytes": 439,
+      "sha256": "6ee88690eddf4e445b928fb02104bc301cd6a697f477bb25be8b0a13ea8e42a5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_o4_remaining_capacity_v1.sbatch",
+      "file": "code/cluster/o3_o4_remaining_capacity_v1.sbatch",
+      "bytes": 432,
+      "sha256": "c6980efe8f635724416cacf41da1f13709166ca6df3d9ad1b1beba970fe0b41f"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/lemma_selection_dev_preparation_v1.sbatch",
+      "file": "code/cluster/lemma_selection_dev_preparation_v1.sbatch",
+      "bytes": 431,
+      "sha256": "223e4b10ddfff0b47131377567071366acf852f7e764b254f55ac9c88f611a6c"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_nameonly_models_v1.py",
+      "file": "code/cluster/o3_nameonly_models_v1.py",
+      "bytes": 1967,
+      "sha256": "fee902fad5d2febf780939c2da740d256fd81be410ddb16bbe60614e914278e5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_control_packet_v2.sbatch",
+      "file": "code/cluster/o3_control_packet_v2.sbatch",
+      "bytes": 430,
+      "sha256": "d26e73aceef23860d32e701d28f9d0b79f3b84e33a4e3b67a4a3b717e6804b16"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_confirm_controls_score_v1.py",
+      "file": "code/cluster/o3_confirm_controls_score_v1.py",
+      "bytes": 2323,
+      "sha256": "fafb7250abd510bf80731a60d02899a02c8be2444554de1bdd8eb8548f6612d5"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/lemma_selection_expanded_dev_score_v1.sbatch",
+      "file": "code/cluster/lemma_selection_expanded_dev_score_v1.sbatch",
+      "bytes": 535,
+      "sha256": "0daf559cf4df6fc899fdbfe9a0c4c7286358db160194f5c0bd965aa1ead65afb"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_replicate_controls_score_v1.py",
+      "file": "code/cluster/o3_replicate_controls_score_v1.py",
+      "bytes": 2343,
+      "sha256": "8f4adf05a7cce40e9536f82ef2314238b248e974cd2a5292aa6c44fd5cd07f58"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/expanded_o3_o4_dev_audit_v1.sbatch",
+      "file": "code/cluster/expanded_o3_o4_dev_audit_v1.sbatch",
+      "bytes": 432,
+      "sha256": "428d2c9d87f0963b73519578d1e817120caa5b6658bc09c64cf5496806faf7c6"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_confirm_candidates_v1.sbatch",
+      "file": "code/cluster/o3_confirm_candidates_v1.sbatch",
+      "bytes": 438,
+      "sha256": "3fe6b02b11697524f5a6e3db304650fd0ff50487ac871f6eb83824be50cd7c9b"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o2_equal_energy_analysis_v1.sbatch",
+      "file": "code/cluster/o2_equal_energy_analysis_v1.sbatch",
+      "bytes": 379,
+      "sha256": "78e884b5c8967365bb2cea4ce22508ee4e893fe36516a73d2b902ca5db839fd8"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/lemma_common_support_v1.sbatch",
+      "file": "code/cluster/lemma_common_support_v1.sbatch",
+      "bytes": 473,
+      "sha256": "a9e82ae96244f5a35eced2aa43437641fd7394c403d0ae8374cc5c0c46be5a48"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_nameonly_replicate_v1.py",
+      "file": "code/cluster/o3_nameonly_replicate_v1.py",
+      "bytes": 2146,
+      "sha256": "a1d67412a8c57b076e3f847601ea1d61e2f7a447bf241e2854df3151f40715f6"
+    },
+    {
+      "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/o3_nameonly_replicate_v1.sbatch",
+      "file": "code/cluster/o3_nameonly_replicate_v1.sbatch",
+      "bytes": 414,
+      "sha256": "5f839a6022b56a3bfd77f5bdb8fa8efecc5ac3706f25ba6a4d69ea116ec55b90"
+    }
+  ]
+}

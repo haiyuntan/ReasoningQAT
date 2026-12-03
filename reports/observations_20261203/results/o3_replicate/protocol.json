@@ -1,0 +1,23 @@
+{
+  "status": "O3_REPLICATE_REVIEW_AND_PROGRAMMATIC_GATE_COMPLETE_NO_FORWARD",
+  "source_cases": 314,
+  "accepted_groups": 104,
+  "excluded": 210,
+  "source_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-192933-592302_o3_replicate_preparation_v1/O3_control_review_packet.jsonl": "157d1f4430c2b49ae1f49098970caa30ad18a14c023da633aa19425f28afadf7",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-192933-592302_o3_replicate_preparation_v1/content_review_luna_high_replicate_v1.json": "d8ebd09bafce987c366e8682439ab7e1e0608754d34fa73c63723b7da827b3d0",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-192933-592302_o3_replicate_preparation_v1/content_review_sol61_low_replicate_v1.json": "4e2ddd105dfdc0033219c701e915f62b80ef9037f6ff3b8f372d244f289e39ac",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_replicate_plan_v1.json": "de2c1105634c600759946a6d681c04815fb600df3252b9f6dbddfb1e5e9909c6",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/group_partitions.jsonl": "2aee1116ea5d685057078fe364876d258a509fb92fa8bf35b6bc2b0563596553",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-192122-095716_expanded_o3_o4_dev_audit_v1/retrieval_dev_candidates.jsonl": "5d95852bf12c993c185f339a581ed8eb19dc30f9e41892170e2e05d219a5f681"
+  },
+  "data_sha256": "32a39943265dd6e16799eea529935c81ed56e01431dbc8cbf86adf1c0b13a44c",
+  "scope": "Held-out O3 replication under frozen o3_replicate_plan_v1; AI content judgments not logical-independence proofs; no Lean",
+  "variants": [
+    "Rplus",
+    "Rctrl",
+    "Rminus",
+    "Rperm"
+  ],
+  "format_gate_policy": "AI format_verified flags are retained as review metadata only; exact entry fields, whitespace, token equality and target identity are independently checked here"
+}

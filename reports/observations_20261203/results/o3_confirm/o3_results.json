@@ -1,0 +1,351 @@
+{
+  "status": "O3_CONFIRM_ANALYSIS_COMPLETE",
+  "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-142754-624808_o3_confirm_controls_score_v1",
+  "groups": 165,
+  "gain_definition": "logp(reference|Rplus)-logp(reference|Rctrl), sequence nats",
+  "models": [
+    {
+      "model": "P0",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -0.7134511774236506,
+        "Rctrl": -7.306186346574263,
+        "Rminus": -7.80353973273075,
+        "Rperm": -2.579241168860233
+      },
+      "absolute_mean_nll": {
+        "Rplus": 0.0578403462084767,
+        "Rctrl": 0.6783236571948918,
+        "Rminus": 0.7234863096507131,
+        "Rperm": 0.23291056882825878
+      },
+      "evidence_gain_mean": 6.592735169150613,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "paired_delta_variance": 0.0,
+      "approx_N_for_point2_nats_80pct": 0,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "model": "P1",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -92.19453833030931,
+        "Rctrl": -93.64479600443984,
+        "Rminus": -93.05073288137262,
+        "Rperm": -92.77372391440652
+      },
+      "absolute_mean_nll": {
+        "Rplus": 6.606426752513617,
+        "Rctrl": 6.730460127285257,
+        "Rminus": 6.65629536330309,
+        "Rperm": 6.681402165197074
+      },
+      "evidence_gain_mean": 1.4502576741305264,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": -5.142477495020086,
+      "delta_ci95": [
+        -6.779510339895885,
+        -3.503618652170355
+      ],
+      "paired_delta_variance": 114.07181032823001,
+      "approx_N_for_point2_nats_80pct": 22384,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": -5.142477495020086,
+          "ci95": [
+            -6.779510339895885,
+            -3.503618652170355
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": -6.233894004243793,
+          "ci95": [
+            -7.998270544066574,
+            -4.410592152060885
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": -1.286604407339385,
+          "ci95": [
+            -2.580349394986124,
+            0.02177321773586757
+          ]
+        }
+      }
+    },
+    {
+      "model": "P2",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -207.36978307203813,
+        "Rctrl": -207.38768414006088,
+        "Rminus": -207.39509203939727,
+        "Rperm": -207.37639605204265
+      },
+      "absolute_mean_nll": {
+        "Rplus": 14.907179328032221,
+        "Rctrl": 14.908991509422178,
+        "Rminus": 14.909094801343516,
+        "Rperm": 14.908710943528849
+      },
+      "evidence_gain_mean": 0.017901068022756865,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": -6.5748341011278555,
+      "delta_ci95": [
+        -8.054520277110013,
+        -5.207024767615579
+      ],
+      "paired_delta_variance": 86.79522499036561,
+      "approx_N_for_point2_nats_80pct": 17032,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": -6.5748341011278555,
+          "ci95": [
+            -8.054520277110013,
+            -5.207024767615579
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": -7.064779587947961,
+          "ci95": [
+            -8.615770715944693,
+            -5.623804587017407
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": -1.8591770114320698,
+          "ci95": [
+            -2.3934254439671836,
+            -1.3797839564988108
+          ]
+        }
+      }
+    },
+    {
+      "model": "P3",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -2.437278938293457,
+        "Rctrl": -9.968987279949767,
+        "Rminus": -10.396682103474935,
+        "Rperm": -4.511653050509366
+      },
+      "absolute_mean_nll": {
+        "Rplus": 0.1781325541581357,
+        "Rctrl": 0.8877621664557303,
+        "Rminus": 0.9202160461072968,
+        "Rperm": 0.37416222264754934
+      },
+      "evidence_gain_mean": 7.5317083416563095,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": 0.9389731725056966,
+      "delta_ci95": [
+        0.18555726253625118,
+        1.6531437847831032
+      ],
+      "paired_delta_variance": 23.770111338714013,
+      "approx_N_for_point2_nats_80pct": 4665,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": 0.9389731725056966,
+          "ci95": [
+            0.18555726253625118,
+            1.6531437847831032
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": 0.8693146098743786,
+          "ci95": [
+            0.1459927236672604,
+            1.5413363657575665
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": 0.20858412077932648,
+          "ci95": [
+            -0.20030003316474684,
+            0.6279478506608442
+          ]
+        }
+      }
+    },
+    {
+      "model": "P4",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -2.3208244901714905,
+        "Rctrl": -9.159059900226016,
+        "Rminus": -9.490035143765537,
+        "Rperm": -4.263918350682114
+      },
+      "absolute_mean_nll": {
+        "Rplus": 0.17029542755609675,
+        "Rctrl": 0.8212395964341528,
+        "Rminus": 0.8440496857731284,
+        "Rperm": 0.3539764296429882
+      },
+      "evidence_gain_mean": 6.838235410054525,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": 0.24550024090391218,
+      "delta_ci95": [
+        -0.4881044803966175,
+        0.9106406422817342
+      ],
+      "paired_delta_variance": 21.44382420854734,
+      "approx_N_for_point2_nats_80pct": 4208,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": 0.24550024090391218,
+          "ci95": [
+            -0.4881044803966175,
+            0.9106406422817342
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": 0.07912209828694662,
+          "ci95": [
+            -0.6007333952007872,
+            0.7032644209717257
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": 0.07730386907404119,
+          "ci95": [
+            -0.29670225837013936,
+            0.453786487001361
+          ]
+        }
+      }
+    },
+    {
+      "model": "P5",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -2.8529257976647577,
+        "Rctrl": -9.638044993082682,
+        "Rminus": -10.020548121134441,
+        "Rperm": -4.285852160598292
+      },
+      "absolute_mean_nll": {
+        "Rplus": 0.20746362131484813,
+        "Rctrl": 0.842248338433279,
+        "Rminus": 0.8696081156437822,
+        "Rperm": 0.334555121579618
+      },
+      "evidence_gain_mean": 6.785119195417924,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": 0.1923840262673118,
+      "delta_ci95": [
+        -0.44241185910773995,
+        0.8157635128136831
+      ],
+      "paired_delta_variance": 17.152737245963287,
+      "approx_N_for_point2_nats_80pct": 3366,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": 0.1923840262673118,
+          "ci95": [
+            -0.44241185910773995,
+            0.8157635128136831
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": 0.07753376816258287,
+          "ci95": [
+            -0.5363517252604166,
+            0.6675703671484282
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": -0.43286362850304805,
+          "ci95": [
+            -0.7695722147912689,
+            -0.10102566574559073
+          ]
+        }
+      }
+    },
+    {
+      "model": "P6",
+      "groups": 165,
+      "absolute_mean_seq_logprob": {
+        "Rplus": -2.7147739352601947,
+        "Rctrl": -10.138725581313624,
+        "Rminus": -10.527987549521706,
+        "Rperm": -4.347941294583407
+      },
+      "absolute_mean_nll": {
+        "Rplus": 0.19689727095331017,
+        "Rctrl": 0.8895994766558991,
+        "Rminus": 0.9157030994141113,
+        "Rperm": 0.34702648135187014
+      },
+      "evidence_gain_mean": 7.42395164605343,
+      "P0_evidence_gain_mean": 6.592735169150613,
+      "evidence_gain_delta_vs_P0": 0.8312164769028172,
+      "delta_ci95": [
+        0.05756474870623964,
+        1.5500897657510004
+      ],
+      "paired_delta_variance": 24.785020568117467,
+      "approx_N_for_point2_nats_80pct": 4864,
+      "comparisons": {
+        "Rctrl": {
+          "delta_vs_P0": 0.8312164769028172,
+          "ci95": [
+            0.05756474870623964,
+            1.5500897657510004
+          ]
+        },
+        "Rminus": {
+          "delta_vs_P0": 0.7231250589544123,
+          "ci95": [
+            -0.03998532006234833,
+            1.4279028347766758
+          ]
+        },
+        "Rperm": {
+          "delta_vs_P0": -0.23262263211337003,
+          "ci95": [
+            -0.6440038126165216,
+            0.19560939427578086
+          ]
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Held-out confirmation: primary P4 minus P0 evidence gain; other model/condition comparisons exploratory; no causal mechanism claim",
+    "Positive gain is not theorem accuracy; inspect both absolute conditions",
+    "Donor irrelevance is AI-audited judgment, no formal logical-independence certification",
+    "Fixed512 candidate budget, content-reviewed subset; precision limited, no power guarantee",
+    "Name-only control not included; name copying and type-information use not separated"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "O3_O4_REMAINING_CAPACITY_COMPLETE_NO_FORWARD",
+  "partitions": {
+    "expanded_dev": {
+      "O3_total_syntax_groups": 1135,
+      "O3_original_rank_budget_groups": 1135,
+      "O3_remaining_syntax_groups": 0,
+      "O3_remaining_name_token_eligible_groups": 0,
+      "O3_exclusions": {},
+      "O4_AST_rows": 648,
+      "O4_exact_family_tokens_nodes_crossdepth_cells": 5,
+      "O4_structural_support_groups": 16,
+      "O4_note": "Necessary structural support only; P0 difficulty, local references and other confounds still uncontrolled"
+    },
+    "expanded_confirm_sealed": {
+      "O3_total_syntax_groups": 3118,
+      "O3_original_rank_budget_groups": 512,
+      "O3_remaining_syntax_groups": 2606,
+      "O3_remaining_name_token_eligible_groups": 1837,
+      "O3_exclusions": {
+        "TARGET_NAME_EXPOSED": 769
+      },
+      "O4_AST_rows": 1884,
+      "O4_exact_family_tokens_nodes_crossdepth_cells": 17,
+      "O4_structural_support_groups": 70,
+      "O4_note": "Necessary structural support only; P0 difficulty, local references and other confounds still uncontrolled"
+    },
+    "expanded_replicate_sealed": {
+      "O3_total_syntax_groups": 1419,
+      "O3_original_rank_budget_groups": 512,
+      "O3_remaining_syntax_groups": 907,
+      "O3_remaining_name_token_eligible_groups": 645,
+      "O3_exclusions": {
+        "TARGET_NAME_EXPOSED": 262
+      },
+      "O4_AST_rows": 819,
+      "O4_exact_family_tokens_nodes_crossdepth_cells": 8,
+      "O4_structural_support_groups": 29,
+      "O4_note": "Necessary structural support only; P0 difficulty, local references and other confounds still uncontrolled"
+    }
+  },
+  "source_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/candidate_inventory.jsonl": "490573bcd41cb25648c0d5e712bc860eb247152650e61e8b6e573f17ea8546db",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/data/raw/train-00000-of-00001.parquet": "5d3239af61185af7d4ab882f38e8c3dc443881616ce1b1e5003f58867fef8c5f",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/audit_o3_o4_remaining_capacity_v1.py": "8e9556041d2912a35da26a0004547aced2c4b2878b3c097027697619baf2cc84"
+  },
+  "limits": [
+    "Only existing expanded partitions; reserve_retained untouched",
+    "No new AI review or model outcomes used",
+    "Remaining O3 eligibility is before exact-token donor construction and full source/donor review",
+    "Capacity on sealed partitions is descriptive only; new confirm budget must freeze before content review/forward",
+    "No relaxation of exclusions or AST matching; no training/Lean/O5/O6"
+  ]
+}

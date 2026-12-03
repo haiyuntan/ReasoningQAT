@@ -1,0 +1,272 @@
+{
+  "status": "REPLICATE_ANALYSIS_COMPLETE",
+  "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-181659-283147_replicate_binding_score_v1",
+  "primary": "P4 minus P0 robust accuracy",
+  "bootstrap": "10000 paired group resamples seed1703",
+  "models": [
+    {
+      "model": "P0",
+      "groups": 108,
+      "pair_accuracy": 0.9606481481481481,
+      "robust_accuracy": 0.8703703703703703,
+      "robust_correct": 94,
+      "delta_robust_vs_P0": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "P0_correct_model_wrong": 0,
+      "P0_wrong_model_correct": 0,
+      "exact_discordant_p": 1.0,
+      "dev_frozen_scale": 1.0,
+      "raw_margin_mse": 0.0,
+      "dev_scale_adjusted_margin_mse": 0.0,
+      "mean_B_S_N_I": [
+        0.360803484916687,
+        9.604715824127197,
+        0.29328166555475305,
+        2.341916667090522
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.8928571428571429,
+          "delta_vs_P0": 0.0
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.8625,
+          "delta_vs_P0": 0.0
+        }
+      }
+    },
+    {
+      "model": "P1",
+      "groups": 108,
+      "pair_accuracy": 0.5092592592592593,
+      "robust_accuracy": 0.027777777777777776,
+      "robust_correct": 3,
+      "delta_robust_vs_P0": -0.8425925925925926,
+      "ci95": [
+        -0.9074074074074074,
+        -0.7685185185185185
+      ],
+      "P0_correct_model_wrong": 91,
+      "P0_wrong_model_correct": 0,
+      "exact_discordant_p": 8.077935669463161e-28,
+      "dev_frozen_scale": 1e-06,
+      "raw_margin_mse": 172.29635169544383,
+      "dev_scale_adjusted_margin_mse": 51.79835489284937,
+      "mean_B_S_N_I": [
+        0.5615549948480394,
+        0.11452828954767298,
+        0.18331312470965916,
+        0.5380404481181392
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.0,
+          "delta_vs_P0": -0.8928571428571429
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.0375,
+          "delta_vs_P0": -0.825
+        }
+      },
+      "secondary_Holm_p": 4.0389678347315804e-27
+    },
+    {
+      "model": "P2",
+      "groups": 108,
+      "pair_accuracy": 0.5023148148148148,
+      "robust_accuracy": 0.046296296296296294,
+      "robust_correct": 5,
+      "delta_robust_vs_P0": -0.8240740740740741,
+      "ci95": [
+        -0.8888888888888888,
+        -0.75
+      ],
+      "P0_correct_model_wrong": 89,
+      "P0_wrong_model_correct": 0,
+      "exact_discordant_p": 3.2311742677852644e-27,
+      "dev_frozen_scale": 0.0010092041274658338,
+      "raw_margin_mse": 129.157512328807,
+      "dev_scale_adjusted_margin_mse": 0.9728448571218296,
+      "mean_B_S_N_I": [
+        0.42096052125648215,
+        -0.00038129532778704607,
+        -0.001361054402810556,
+        -0.018213715818193223
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.07142857142857142,
+          "delta_vs_P0": -0.8214285714285714
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.0375,
+          "delta_vs_P0": -0.825
+        }
+      },
+      "secondary_Holm_p": 1.2924697071141057e-26
+    },
+    {
+      "model": "P3",
+      "groups": 108,
+      "pair_accuracy": 0.9097222222222222,
+      "robust_accuracy": 0.7129629629629629,
+      "robust_correct": 77,
+      "delta_robust_vs_P0": -0.1574074074074074,
+      "ci95": [
+        -0.24074074074074073,
+        -0.07407407407407407
+      ],
+      "P0_correct_model_wrong": 20,
+      "P0_wrong_model_correct": 3,
+      "exact_discordant_p": 0.00048828125,
+      "dev_frozen_scale": 0.7682470648508035,
+      "raw_margin_mse": 21.08995746286392,
+      "dev_scale_adjusted_margin_mse": 11.266103188862205,
+      "mean_B_S_N_I": [
+        0.32077414018136485,
+        6.9152672158347235,
+        0.1953683959113227,
+        2.818980433322765
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.6785714285714286,
+          "delta_vs_P0": -0.21428571428571427
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.725,
+          "delta_vs_P0": -0.1375
+        }
+      },
+      "secondary_Holm_p": 0.0009765625
+    },
+    {
+      "model": "P4",
+      "groups": 108,
+      "pair_accuracy": 0.9050925925925926,
+      "robust_accuracy": 0.7129629629629629,
+      "robust_correct": 77,
+      "delta_robust_vs_P0": -0.1574074074074074,
+      "ci95": [
+        -0.25,
+        -0.07407407407407407
+      ],
+      "P0_correct_model_wrong": 21,
+      "P0_wrong_model_correct": 4,
+      "exact_discordant_p": 0.0009105205535888672,
+      "dev_frozen_scale": 0.6261067590967648,
+      "raw_margin_mse": 30.3720349066222,
+      "dev_scale_adjusted_margin_mse": 8.33789689153031,
+      "mean_B_S_N_I": [
+        0.022618918507187454,
+        5.608196207770595,
+        0.3720683190557692,
+        2.1457489221184343
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.6785714285714286,
+          "delta_vs_P0": -0.21428571428571427
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.725,
+          "delta_vs_P0": -0.1375
+        }
+      }
+    },
+    {
+      "model": "P5",
+      "groups": 108,
+      "pair_accuracy": 0.9050925925925926,
+      "robust_accuracy": 0.7222222222222222,
+      "robust_correct": 78,
+      "delta_robust_vs_P0": -0.14814814814814814,
+      "ci95": [
+        -0.23148148148148148,
+        -0.06481481481481481
+      ],
+      "P0_correct_model_wrong": 19,
+      "P0_wrong_model_correct": 3,
+      "exact_discordant_p": 0.0008554458618164062,
+      "dev_frozen_scale": 0.5066125420223081,
+      "raw_margin_mse": 42.65033963614316,
+      "dev_scale_adjusted_margin_mse": 7.718078843793331,
+      "mean_B_S_N_I": [
+        0.23671415779325697,
+        4.867399072205579,
+        0.4227868296481945,
+        1.6770136908248618
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.6785714285714286,
+          "delta_vs_P0": -0.21428571428571427
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.7375,
+          "delta_vs_P0": -0.125
+        }
+      },
+      "secondary_Holm_p": 0.0009765625
+    },
+    {
+      "model": "P6",
+      "groups": 108,
+      "pair_accuracy": 0.8912037037037037,
+      "robust_accuracy": 0.6574074074074074,
+      "robust_correct": 71,
+      "delta_robust_vs_P0": -0.21296296296296297,
+      "ci95": [
+        -0.2962962962962963,
+        -0.12962962962962962
+      ],
+      "P0_correct_model_wrong": 25,
+      "P0_wrong_model_correct": 2,
+      "exact_discordant_p": 5.647540092468262e-06,
+      "dev_frozen_scale": 0.6202810345800426,
+      "raw_margin_mse": 34.27640550732923,
+      "dev_scale_adjusted_margin_mse": 12.412415822692221,
+      "mean_B_S_N_I": [
+        0.4245070528101038,
+        5.644662896792094,
+        0.20684294347409848,
+        2.4284719228744507
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 28,
+          "robust_accuracy": 0.6071428571428571,
+          "delta_vs_P0": -0.2857142857142857
+        },
+        "warning_present": {
+          "groups": 80,
+          "robust_accuracy": 0.675,
+          "delta_vs_P0": -0.1875
+        }
+      },
+      "secondary_Holm_p": 1.6942620277404785e-05
+    }
+  ],
+  "limits": [
+    "108 selected AI-reviewed groups, below approximate planned power target",
+    "Same-source selected-probe association; no Lean or human certification",
+    "No matched capability controls: binding specificity not established",
+    "Scale uncertainty not included; no confirm refit",
+    "Warning flags retained as supplied by reviewers; absence is not quality certification"
+  ]
+}

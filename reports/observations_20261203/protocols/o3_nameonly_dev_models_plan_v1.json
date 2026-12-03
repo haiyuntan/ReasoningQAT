@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_BEFORE_W2_NAMEONLY_SCORING",
+  "stage": "Exploratory dev only",
+  "groups": 85,
+  "data_source": "runs/20261202-184114-502210_o3_nameonly_dev_p0_v1",
+  "models": [
+    "P4",
+    "P3",
+    "P6",
+    "P5",
+    "P1",
+    "P2"
+  ],
+  "primary": "P4 minus P0 difference in full-evidence minus name-only reference sequence logprob gain",
+  "secondary": "All other checkpoints and absolute full/name-only NLL",
+  "bootstrap": {
+    "unit": "group",
+    "repetitions": 10000,
+    "seed": 1703
+  },
+  "reuse": "Reuse existing frozen full-evidence scores for identical group/prompt/target hashes; reuse P0 name-only scores; compute only missing name-only scores",
+  "limits": [
+    "Posthoc exploratory dev after O3 confirmation; no new confirm claim",
+    "Statement and informal-name removal shortens input; cannot isolate pure type-information cause",
+    "No sample selection using W2 outcomes; all85 frozen groups retained"
+  ]
+}

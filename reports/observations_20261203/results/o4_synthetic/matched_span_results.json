@@ -1,0 +1,343 @@
+{
+  "covariates": "P0 span NLL quartile, exact token count, relative position thirds, dev lexical frequency bins 5/20",
+  "bootstrap": "10000 paired group multinomial resamples, recompute cell counts and min-frequency weights",
+  "inference": "Dev association only; lexical/parser errors and unmatched examples remain limitations",
+  "results": [
+    {
+      "model": "P0",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P1",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": -1.8884223837059855,
+      "ci95": [
+        -2.53735270884034,
+        -1.0317310247963367
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P2",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": 0.1914800010364206,
+      "ci95": [
+        -0.3594093305374202,
+        0.7834447433883199
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P3",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": -0.1926260768493494,
+      "ci95": [
+        -0.42972529607246857,
+        -0.0044991306716628925
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P4",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": -0.16931267913982773,
+      "ci95": [
+        -0.35302005359993865,
+        -0.015821292006872784
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P5",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": -0.09767079225990799,
+      "ci95": [
+        -0.22965910257595093,
+        0.03722235500416601
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P6",
+      "comparator": "retrieved_global_name",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 54,
+      "local_spans": 251,
+      "comparator_spans": 145,
+      "matching_weight": 105.0,
+      "effect": -0.1495084461410647,
+      "ci95": [
+        -0.3692930070319826,
+        0.026373117715062754
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P0",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P1",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": -0.18408867937252388,
+      "ci95": [
+        -0.6186913675803373,
+        0.2280453463070107
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P2",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": 1.8248608151739472,
+      "ci95": [
+        1.169796452669292,
+        2.602979239953277
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P3",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": -0.018732039373282373,
+      "ci95": [
+        -0.05373175496872876,
+        0.02410069618474527
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P4",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": -0.009044467663015674,
+      "ci95": [
+        -0.04763852443185126,
+        0.04569097972838243
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P5",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": -0.12948495524139367,
+      "ci95": [
+        -0.18660961384910824,
+        -0.07110822941680921
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P6",
+      "comparator": "keyword",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 43,
+      "local_spans": 607,
+      "comparator_spans": 1365,
+      "matching_weight": 431.0,
+      "effect": -0.05830822124206146,
+      "ci95": [
+        -0.09838810711232707,
+        -0.014033717106276478
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P0",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P1",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": 1.1440782458236904,
+      "ci95": [
+        0.6416235350522043,
+        1.5368692737003036
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P2",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": 0.8625709980808355,
+      "ci95": [
+        0.4469700197695759,
+        1.2834188220639726
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P3",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": -0.014964270143259606,
+      "ci95": [
+        -0.048976072080290575,
+        0.03886592539311765
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P4",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": -0.0011861658032831215,
+      "ci95": [
+        -0.040200233779017096,
+        0.06573362486119123
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P5",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": -0.06852282388015671,
+      "ci95": [
+        -0.10385735044738412,
+        -0.025217752484068743
+      ],
+      "bootstrap_empty_support": 0
+    },
+    {
+      "model": "P6",
+      "comparator": "syntax",
+      "status": "EXPLORATORY_DEV_MATCHED_ASSOCIATION",
+      "contrast": "local reference delta minus comparator delta",
+      "matched_cells": 42,
+      "local_spans": 604,
+      "comparator_spans": 2933,
+      "matching_weight": 397.0,
+      "effect": -0.03616340218801763,
+      "ci95": [
+        -0.06610724513119269,
+        0.0145587977422064
+      ],
+      "bootstrap_empty_support": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "NAMEONLY_ALL_MODELS_REPLICATE_ANALYSIS_COMPLETE",
+  "models": {
+    "P0": "COMPLETE",
+    "P4": "COMPLETE",
+    "P3": "COMPLETE",
+    "P6": "COMPLETE",
+    "P5": "COMPLETE",
+    "P1": "COMPLETE",
+    "P2": "COMPLETE"
+  },
+  "current_model": "P2"
+}

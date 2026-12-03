@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_BEFORE_REPLICATE_CONTENT_REVIEW_OR_FORWARD",
+  "version": "expanded-v2-replicate-v1",
+  "candidate_group_budget": 1071,
+  "selection": "All O1 candidate groups in expanded_replicate_sealed; one row per group by existing deterministic sample_id rank, group-rank batches; no score-based selection",
+  "purpose": "Same-source held-out replication of natural O1/O2 confirm association, not independent-source validation",
+  "primary": "P4 minus P0 four-variant robust accuracy; paired10000 group bootstrap seed1703, exact discordant-pair test",
+  "secondary": "P1,P2,P3,P5,P6 versus P0 with Holm adjustment; PairAcc/Walsh components and warning strata exploratory",
+  "O2": "Reuse positive scales fitted on original expanded dev87 groups; no refit on confirm or replicate",
+  "review": "Two independent gpt-6-luna/high reviewers, source-only mutually blind, full input/state/tactic; store exact required construction fields during initial review",
+  "construction": "Two independent explicit named Prop proof roots and two complete original single-line state declarations; exact source plus and literal simultaneous root-swap minus; no structure/anonymous-instance roots or imaginary target binders",
+  "intervention": "Alpha preprocessing changes input and target together. Then freeze plus/minus; s=-1 exchanges input bindings/references only. Wrong-type fixed plus is expected, not a rejection reason",
+  "exclusions": "Automation-macro foils, unsafe scopes/declaration dependencies, source contradictions, ambiguous state-to-tactic mapping; copy/unused counterpart not automatic exclusion, record warnings",
+  "stop_rule": "Review whole fixed pool, freeze all mutually accepted gate-passing groups, then score all; no outcome-dependent early stopping or label relaxation",
+  "power": "Likely limited effective N; report actual confidence intervals without claiming 5pp/80% power achieved",
+  "preserve": "Original splits, confirm results, model assets and unselected reserve unchanged; new observation samples never enter training; no Lean, online retrieval, training, O5/O6"
+}

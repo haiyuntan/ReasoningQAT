@@ -1,0 +1,21 @@
+{
+  "status": "FROZEN_BEFORE_CONFIRM_CONTENT_REVIEW_OR_FORWARD",
+  "version": "expanded-v2-confirm-v1",
+  "dev_run": "runs/20261128-172506-157510_expanded_binding_v2",
+  "dev_effective_groups": 87,
+  "dev_reviewed_groups": 512,
+  "candidate_group_budget": 2352,
+  "selection": "All O1 candidate groups in expanded_confirm_sealed, one source row per original group chosen by existing deterministic sample_id rank; no score-based selection",
+  "review_batches": "Deterministic group rank order, batches of at most256; both independent AI reviewers complete all cases before final intersection and transform/token gates",
+  "forward_stop_rule": "No confirm model forward until all fixed-pool review batches complete and final eligible manifest frozen; evaluate all eligible groups without outcome-dependent stopping",
+  "primary": "Paired P4 minus P0 robust accuracy difference; robust means all four semantic/display variants have strictly positive correct margin; ties count incorrect",
+  "primary_inference": "Report paired group bootstrap 95% CI,10000 resamples seed1703, and exact two-sided discordant-pair binomial test; full-pool selected-probe association, not population causality",
+  "secondary": "P1,P2,P3,P5,P6 versus P0 robust differences as five comparisons with Holm adjustment; PairAcc, Walsh components and warning-stratified results exploratory",
+  "O2_scaling": "Use dev-fitted positive scale per model unchanged on confirm; do not refit confirm for transfer claims. Mathematical equal-energy controls remain non-model evidence",
+  "power_limit": "Dev estimates N462 unadjusted or687 family5 for5pp/80% are approximate. Candidate2352 times dev acceptance87/512 predicts about400; do not claim target power achieved. Report actual N and CI, retain insufficient precision if applicable",
+  "review_criteria": "Unchanged strict proof-pair, explicit fixed plus/minus, independent scope, declaration-order, token and transform criteria; no relaxed labels to reach N",
+  "data_quality": "Preserve per-case quality warnings; report warning-bearing and warning-free strata, without posthoc dropping inconvenient scores",
+  "replicate": "expanded_replicate_sealed stays sealed; no new training, Lean, retrieval service, formal miniF2F evaluation, O5 or O6",
+  "assets": "Existing P0-P6 checkpoints and original native scoring/runtime gates unchanged",
+  "protocol_scope": "Confirm O1/O2 probe association only; no binding-specificity claim without matched capability controls; two AI reviewers not human or Lean certification"
+}

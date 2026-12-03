@@ -1,0 +1,115 @@
+{
+  "status": "FROZEN",
+  "version": "O0-v1",
+  "frozen_at": "2026-11-27T15:30:17.440447+08:00",
+  "host": "gpuh09",
+  "job_id": "325008",
+  "models": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "scope": "O0 natural-original reference NLL only; no training, online retrieval, Lean, search or benchmark",
+  "parity_gates": {
+    "P0": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P0/parity.json",
+    "P3": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P3/parity.json",
+    "P4": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P4/parity.json",
+    "P5": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P5/parity.json",
+    "P6": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P6/parity.json",
+    "P2": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-145823-014010_observation_dev/P2/parity.json",
+    "P1": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-152243-584089_observation_dev/P1/parity.json"
+  },
+  "code_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/observe_dev.py": "10f985a54106915bd06f6590864eba34e49569c07e2f1b6b805501c5249e0f65",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/score_pilot.py": "6ff34b832128f4840a7e385993161a8b10bbb653bb5a981760e3750b8a09addf",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/observation_dev.py": "8881ef4f7c4ddc73050947021c5c8f6ebc8d7bcd24d1077994e15696e300c629",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/cluster/observation_confirm.py": "1ef73429fd439978a1a5bda5ff4c5494b11183e1c5d35b0890109213424f1099",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/summarize_o0.py": "a00573b2e051d6af4904e8540bcc0e3422836356436a1e41e018cbf8f6e295dc",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/freeze_o0.py": "053698408010ee7e214b81751d2dae7ec3583978a83f95c992cd4c7ef1f96166"
+  },
+  "input_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/manifests/split_manifest.jsonl": "b1093a0983f26099a2580ad39c5bac9cb78f68d6a401b4db3ceaaee388ce690e",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/manifests/checkpoints.json": "238152a08dd2d4d0e5399070cadc432f5ee72d132d0b1be954edf39e83dcf893",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/manifests/data_audit.json": "358bf52940a1a28739b047d54ac2502c205382669f444c0e10bd641e8039e813",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P0/parity.json": "68e75e0f5ac75ad52720872d5760b99067eb9443dece972fb4838f39176fb9dd",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P3/parity.json": "ff7b1423a1b9803dc13f50bdae7b275377ed354e357d61dd5c7d553a482557d5",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P4/parity.json": "4fdaa9a0dc80f51524836687fa1fcf4c33ad2735c101efd03ec520bbcd7c8ed6",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P5/parity.json": "cad315eeff7f14c1abc8b45e2a3ce3219b3ecdb63796b5634afe2ace1446a211",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-140404-147338_observation_dev/P6/parity.json": "84ab6913c48aa9789cd9cf8a1ae8e60cf0ee5e1351c68f4ff2c7e0f9de206e05",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-145823-014010_observation_dev/P2/parity.json": "c3e4476a268c90c783c257b07806ca1e4f28525c3a5d8c3c711f9854aca181ee",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261127-152243-584089_observation_dev/P1/parity.json": "1e04e68e0021f910fea9a0192340a482d0404c9c27e89b5917c18b9c17962b9a"
+  },
+  "data_revision": "91bb339e61ff045d3ebf97cd94d1df1d755dd745",
+  "partitions": {
+    "confirm_groups": 1800,
+    "replicate_groups": 750,
+    "replication_limit": "same-source held-out clusters; independent-source replication unavailable"
+  },
+  "scorer": {
+    "max_total_tokens": 4096,
+    "batch_size": 1,
+    "dtype": "bfloat16",
+    "attention": "eager",
+    "logsumexp": "float32",
+    "eos": false,
+    "stop": false,
+    "truncation": false,
+    "template": "unchanged P0 native tokenizer template; raw input preserved",
+    "P1": "same quantized values; TorchQuantLinear BF16 matmul then bias add; verified against native"
+  },
+  "primary": {
+    "comparison": "P4-P0",
+    "metric": "paired sample-macro reference token NLL difference",
+    "alternative": "two-sided",
+    "practical_threshold": null
+  },
+  "statistics": {
+    "cluster": "frozen conservative group_id",
+    "bootstrap": 10000,
+    "seed": 1703,
+    "confidence": 0.95,
+    "p": "two-sided centered cluster bootstrap, Monte Carlo +1; approximate",
+    "multiplicity": "planned five-hypothesis family: Holm conservative first step p*5; O1-O4 untested/NA",
+    "checkpoint_seed_limit": "conditional on existing checkpoint and sample distribution, not training-seed inference"
+  },
+  "strata": {
+    "family": "frozen existing manifest categories",
+    "target_token_edges": [
+      8,
+      16,
+      32
+    ],
+    "P0_NLL_quartiles": [
+      0.0015567274167270734,
+      0.008066467210358263,
+      0.06002430482344194
+    ],
+    "input_token_quartiles": [
+      820.75,
+      943.0,
+      1119.5
+    ],
+    "common_support": "report counts and missingness; no outcome-dependent exclusions"
+  },
+  "eligibility": "frozen split manifest; shared whole-input >4096 excluded without truncation; same exclusions across models",
+  "other_hypotheses": {
+    "O1": "BLOCKED_DUAL_SEMANTIC_REVIEW",
+    "O2": "BLOCKED_REQUIRES_O1",
+    "O3": "DEFERRED_ENTRY_AND_CONTROL_QA",
+    "O4": "DEFERRED_AST_PARSER_QA",
+    "O5": "DEFERRED_REQUIRES_MAIN_REPORT_REVIEW",
+    "O6": "DEFERRED_REQUIRES_MAIN_REPORT_REVIEW"
+  },
+  "limits": [
+    "P0 likely saw official SFT source; not an unseen-theorem evaluation",
+    "Raw reference tactics are not uniquely correct; no new verifier correctness labels",
+    "Aggressive declaration-shape grouping can over-group; theorem independence unproven",
+    "No semantic-specific mechanism inference from NLL alone",
+    "No INT2 throughput claim",
+    "Future specialized exploratory hypotheses need independent pre-registered holdout, not selected using O0 confirm outcomes"
+  ]
+}

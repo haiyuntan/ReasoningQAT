@@ -1,0 +1,14 @@
+{
+  "status": "O3_NAMEONLY_REPLICATE_PREPARED_NO_FORWARD",
+  "groups": 104,
+  "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261202-220940-518474_o3_replicate_controls_score_v1/o3_controls.jsonl",
+  "source_sha256": "32a39943265dd6e16799eea529935c81ed56e01431dbc8cbf86adf1c0b13a44c",
+  "data_sha256": "51247715fcd3dead6e82e5c0be51499e638b7d9069a64f94df9fe1030ac609df",
+  "intervention": "Only target retrieval entry informal-name and formal-statement content removed; original ID/formal-name, label order and newline layout retained. Other entries and proof state unchanged.",
+  "limits": [
+    "Prespecified secondary same-source replicate information-removal sensitivity; not a new primary test",
+    "Input token length decreases: information removal and length are confounded; no pure causal type-information claim",
+    "Original same reference target IDs; no name fabrication or Lean certification",
+    "All104 frozen replicate groups retained; no score-based selection"
+  ]
+}

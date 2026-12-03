@@ -1,0 +1,14 @@
+{
+  "status": "O3_NAMEONLY_DEV_PREPARED_NO_FORWARD",
+  "groups": 85,
+  "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-212324-986167_o3_controls_gate_v1/o3_controls.jsonl",
+  "source_sha256": "ba517b509949ee13a3b2f2d150a457415da2e5f8fba34f9ae1762d11a9e7074e",
+  "data_sha256": "909170841885d6ca6e7f10e09062ec0d2fa710697e3fc57ed1e2aef4e3a0858b",
+  "intervention": "Only target retrieval entry informal-name and formal-statement content removed; original ID/formal-name, label order and newline layout retained. Other entries and proof state unchanged.",
+  "limits": [
+    "Exploratory dev after O3 confirmation; not a new preregistered confirm test",
+    "Input token length decreases: information removal and length are confounded; no pure causal type-information claim",
+    "Original same reference target IDs; no name fabrication or Lean certification",
+    "P0-only feasibility must precede any all-model extension"
+  ]
+}

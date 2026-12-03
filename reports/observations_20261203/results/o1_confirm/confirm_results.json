@@ -1,0 +1,272 @@
+{
+  "status": "CONFIRM_ANALYSIS_COMPLETE",
+  "source": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261130-191301-783266_confirm_binding_score_v1",
+  "primary": "P4 minus P0 robust accuracy",
+  "bootstrap": "10000 paired group resamples seed1703",
+  "models": [
+    {
+      "model": "P0",
+      "groups": 231,
+      "pair_accuracy": 0.9404761904761905,
+      "robust_accuracy": 0.8354978354978355,
+      "robust_correct": 193,
+      "delta_robust_vs_P0": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "P0_correct_model_wrong": 0,
+      "P0_wrong_model_correct": 0,
+      "exact_discordant_p": 1.0,
+      "dev_frozen_scale": 1.0,
+      "raw_margin_mse": 0.0,
+      "dev_scale_adjusted_margin_mse": 0.0,
+      "mean_B_S_N_I": [
+        0.4146807926557797,
+        8.962527592976889,
+        0.20635937405871108,
+        2.3428600443390026
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.7735849056603774,
+          "delta_vs_P0": 0.0
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.8539325842696629,
+          "delta_vs_P0": 0.0
+        }
+      }
+    },
+    {
+      "model": "P1",
+      "groups": 231,
+      "pair_accuracy": 0.5248917748917749,
+      "robust_accuracy": 0.05194805194805195,
+      "robust_correct": 12,
+      "delta_robust_vs_P0": -0.7835497835497836,
+      "ci95": [
+        -0.8354978354978355,
+        -0.7272727272727273
+      ],
+      "P0_correct_model_wrong": 183,
+      "P0_wrong_model_correct": 2,
+      "exact_discordant_p": 7.017149292273913e-52,
+      "dev_frozen_scale": 1e-06,
+      "raw_margin_mse": 161.6609200720533,
+      "dev_scale_adjusted_margin_mse": 48.98948651355414,
+      "mean_B_S_N_I": [
+        0.19832420710361365,
+        0.12279850631565242,
+        0.04831686525633841,
+        0.276809168584419
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.03773584905660377,
+          "delta_vs_P0": -0.7358490566037735
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.056179775280898875,
+          "delta_vs_P0": -0.797752808988764
+        }
+      },
+      "secondary_Holm_p": 2.8068597169095653e-51
+    },
+    {
+      "model": "P2",
+      "groups": 231,
+      "pair_accuracy": 0.5064935064935064,
+      "robust_accuracy": 0.025974025974025976,
+      "robust_correct": 6,
+      "delta_robust_vs_P0": -0.8095238095238095,
+      "ci95": [
+        -0.8614718614718615,
+        -0.7575757575757576
+      ],
+      "P0_correct_model_wrong": 188,
+      "P0_wrong_model_correct": 1,
+      "exact_discordant_p": 4.842999409842655e-55,
+      "dev_frozen_scale": 0.0010092041274658338,
+      "raw_margin_mse": 120.2019436680711,
+      "dev_scale_adjusted_margin_mse": 1.8205387156452864,
+      "mean_B_S_N_I": [
+        0.6700739241265631,
+        0.0006739649421724922,
+        -0.0025155884878976004,
+        -0.012609157727394269
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.018867924528301886,
+          "delta_vs_P0": -0.7547169811320755
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.028089887640449437,
+          "delta_vs_P0": -0.8258426966292135
+        }
+      },
+      "secondary_Holm_p": 2.4214997049213275e-54
+    },
+    {
+      "model": "P3",
+      "groups": 231,
+      "pair_accuracy": 0.8755411255411255,
+      "robust_accuracy": 0.6147186147186147,
+      "robust_correct": 142,
+      "delta_robust_vs_P0": -0.22077922077922077,
+      "ci95": [
+        -0.2813852813852814,
+        -0.1645021645021645
+      ],
+      "P0_correct_model_wrong": 55,
+      "P0_wrong_model_correct": 4,
+      "exact_discordant_p": 1.6979681549678105e-12,
+      "dev_frozen_scale": 0.7682470648508035,
+      "raw_margin_mse": 21.72551784851168,
+      "dev_scale_adjusted_margin_mse": 13.444291653250698,
+      "mean_B_S_N_I": [
+        0.49131382388986033,
+        6.574173922146554,
+        -0.03667924208042426,
+        2.9370973584971902
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.4716981132075472,
+          "delta_vs_P0": -0.3018867924528302
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.6573033707865169,
+          "delta_vs_P0": -0.19662921348314608
+        }
+      },
+      "secondary_Holm_p": 3.395936309935621e-12
+    },
+    {
+      "model": "P4",
+      "groups": 231,
+      "pair_accuracy": 0.8658008658008658,
+      "robust_accuracy": 0.6060606060606061,
+      "robust_correct": 140,
+      "delta_robust_vs_P0": -0.22943722943722944,
+      "ci95": [
+        -0.29004329004329005,
+        -0.16883116883116883
+      ],
+      "P0_correct_model_wrong": 58,
+      "P0_wrong_model_correct": 5,
+      "exact_discordant_p": 1.6623508125590547e-12,
+      "dev_frozen_scale": 0.6261067590967648,
+      "raw_margin_mse": 28.699481434487378,
+      "dev_scale_adjusted_margin_mse": 9.841512931415654,
+      "mean_B_S_N_I": [
+        0.31166866744235483,
+        5.363639888309297,
+        0.07005590071409812,
+        2.3957811217287404
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.4716981132075472,
+          "delta_vs_P0": -0.3018867924528302
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.6460674157303371,
+          "delta_vs_P0": -0.20786516853932585
+        }
+      }
+    },
+    {
+      "model": "P5",
+      "groups": 231,
+      "pair_accuracy": 0.8722943722943723,
+      "robust_accuracy": 0.6406926406926406,
+      "robust_correct": 148,
+      "delta_robust_vs_P0": -0.19480519480519481,
+      "ci95": [
+        -0.2554112554112554,
+        -0.13852813852813853
+      ],
+      "P0_correct_model_wrong": 51,
+      "P0_wrong_model_correct": 6,
+      "exact_discordant_p": 5.676193126635809e-10,
+      "dev_frozen_scale": 0.5066125420223081,
+      "raw_margin_mse": 37.82112045904529,
+      "dev_scale_adjusted_margin_mse": 8.969191793690017,
+      "mean_B_S_N_I": [
+        0.3052306804822121,
+        4.66942201445113,
+        0.17989607703634156,
+        1.7934666103098815
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.4716981132075472,
+          "delta_vs_P0": -0.3018867924528302
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.6910112359550562,
+          "delta_vs_P0": -0.16292134831460675
+        }
+      },
+      "secondary_Holm_p": 5.676193126635809e-10
+    },
+    {
+      "model": "P6",
+      "groups": 231,
+      "pair_accuracy": 0.854978354978355,
+      "robust_accuracy": 0.5757575757575758,
+      "robust_correct": 133,
+      "delta_robust_vs_P0": -0.2597402597402597,
+      "ci95": [
+        -0.3203463203463203,
+        -0.20346320346320346
+      ],
+      "P0_correct_model_wrong": 62,
+      "P0_wrong_model_correct": 2,
+      "exact_discordant_p": 2.2562247209423347e-16,
+      "dev_frozen_scale": 0.6202810345800426,
+      "raw_margin_mse": 32.051556161515734,
+      "dev_scale_adjusted_margin_mse": 13.766564537751663,
+      "mean_B_S_N_I": [
+        0.5041919807334999,
+        5.372826949858562,
+        -0.0043554017038056345,
+        2.690073944273449
+      ],
+      "strata": {
+        "warning_absent": {
+          "groups": 53,
+          "robust_accuracy": 0.4528301886792453,
+          "delta_vs_P0": -0.32075471698113206
+        },
+        "warning_present": {
+          "groups": 178,
+          "robust_accuracy": 0.6123595505617978,
+          "delta_vs_P0": -0.24157303370786518
+        }
+      },
+      "secondary_Holm_p": 6.768674162827004e-16
+    }
+  ],
+  "limits": [
+    "231 selected AI-reviewed groups, below approximate planned power target",
+    "Same-source selected-probe association; no Lean or human certification",
+    "No matched capability controls: binding specificity not established",
+    "Scale uncertainty not included; no confirm refit",
+    "Warning flags retained as supplied by reviewers; absence is not quality certification"
+  ]
+}

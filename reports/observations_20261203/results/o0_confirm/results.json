@@ -1,0 +1,172 @@
+{
+  "phase": "confirm",
+  "primary": {
+    "samples": 3353,
+    "groups": 1800,
+    "delta_mean": 0.10562327155792367,
+    "delta_median": 0.04369911780724158,
+    "delta_p90": 0.37033207484654024,
+    "delta_p95": 0.588767775278242,
+    "ci95": [
+      0.08947091442622461,
+      0.12087829233343944
+    ],
+    "p_centered_bootstrap": 9.999000099990002e-05,
+    "macro_nll": 0.2366684400101078,
+    "token_micro_nll": 0.14590536871432677,
+    "p_conservative_planned_family5": 0.0004999500049995
+  },
+  "models": {
+    "P0": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "delta_p90": 0.0,
+      "delta_p95": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_centered_bootstrap": 1.0,
+      "macro_nll": 0.1310451684521841,
+      "token_micro_nll": 0.059081488743672465
+    },
+    "P1": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 5.735780652546163,
+      "delta_median": 5.810173869132996,
+      "delta_p90": 7.213229815165202,
+      "delta_p95": 7.634275817871092,
+      "ci95": [
+        5.681283442370451,
+        5.79080045393682
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "macro_nll": 5.866825820998348,
+      "token_micro_nll": 5.584255075522472
+    },
+    "P2": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 14.545115721908587,
+      "delta_median": 14.594041911038484,
+      "delta_p90": 16.14886112213135,
+      "delta_p95": 16.865642038072856,
+      "ci95": [
+        14.480757644117302,
+        14.60729667507966
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "macro_nll": 14.676160890360771,
+      "token_micro_nll": 14.644505907044001
+    },
+    "P3": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 0.1158611303816317,
+      "delta_median": 0.03950803420122932,
+      "delta_p90": 0.3951282119750977,
+      "delta_p95": 0.6429340325869045,
+      "ci95": [
+        0.09844571494052598,
+        0.13246699914230678
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "macro_nll": 0.24690629883381585,
+      "token_micro_nll": 0.1530131552212615
+    },
+    "P4": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 0.10562327155792367,
+      "delta_median": 0.04369911780724158,
+      "delta_p90": 0.37033207484654024,
+      "delta_p95": 0.588767775278242,
+      "ci95": [
+        0.08947091442622461,
+        0.12087829233343944
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "macro_nll": 0.2366684400101078,
+      "token_micro_nll": 0.14590536871432677
+    },
+    "P5": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 0.18358324644918453,
+      "delta_median": 0.07295725080702041,
+      "delta_p90": 0.4988730294363841,
+      "delta_p95": 0.8149380366007485,
+      "ci95": [
+        0.16391310884663604,
+        0.20400368467874322
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "macro_nll": 0.31462841490136867,
+      "token_micro_nll": 0.19926497515168462
+    },
+    "P6": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 0.1387305690339466,
+      "delta_median": 0.05190580718371333,
+      "delta_p90": 0.4442541758219401,
+      "delta_p95": 0.7078537940979004,
+      "ci95": [
+        0.12163893040245113,
+        0.15525928915794415
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05,
+      "macro_nll": 0.2697757374861307,
+      "token_micro_nll": 0.1726587643625288
+    }
+  },
+  "secondary": {
+    "P4-P3": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": -0.01023785882370804,
+      "delta_median": 0.0003458658854166667,
+      "delta_p90": 0.0425147669655936,
+      "delta_p95": 0.08206937154134104,
+      "ci95": [
+        -0.014380872473304296,
+        -0.006167363653595324
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05
+    },
+    "P6-P3": {
+      "samples": 3353,
+      "groups": 1800,
+      "delta_mean": 0.022869438652314885,
+      "delta_median": 0.0019393920898437278,
+      "delta_p90": 0.17468923325704355,
+      "delta_p95": 0.27021095275878826,
+      "ci95": [
+        0.014518181247307861,
+        0.03160303207273284
+      ],
+      "p_centered_bootstrap": 9.999000099990002e-05
+    }
+  },
+  "failures": {},
+  "limitations": [
+    "P0 likely saw official SFT source; not an unseen-theorem evaluation",
+    "Raw reference tactics are not uniquely correct; no new verifier correctness labels",
+    "Aggressive declaration-shape grouping can over-group; theorem independence unproven",
+    "No semantic-specific mechanism inference from NLL alone",
+    "No INT2 throughput claim",
+    "Future specialized exploratory hypotheses need independent pre-registered holdout, not selected using O0 confirm outcomes"
+  ],
+  "status": "O0_CONFIRM_SUMMARY_ONLY",
+  "other_hypotheses": {
+    "O1": "BLOCKED_DUAL_SEMANTIC_REVIEW",
+    "O2": "BLOCKED_REQUIRES_O1",
+    "O3": "DEFERRED_ENTRY_AND_CONTROL_QA",
+    "O4": "DEFERRED_AST_PARSER_QA",
+    "O5": "DEFERRED_REQUIRES_MAIN_REPORT_REVIEW",
+    "O6": "DEFERRED_REQUIRES_MAIN_REPORT_REVIEW"
+  }
+}

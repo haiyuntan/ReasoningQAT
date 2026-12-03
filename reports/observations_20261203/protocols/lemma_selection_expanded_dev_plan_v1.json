@@ -1,0 +1,20 @@
+{
+  "status": "FROZEN_BEFORE_EXPANDED_PREPARATION",
+  "reason": "Initial15 reviewed controls yielded only4 fixed-cell distinct-group matches to O1dev87",
+  "source": "Frozen811 O3 development source groups excluding all85 previously used initial source groups",
+  "source_groups": 726,
+  "scope": "Expanded dev only; no confirm or replicate; no W2 control scores",
+  "rules": [
+    "Census all726 unused groups in frozen source order",
+    "Same single lemma substitution and authentic original retrieval entries",
+    "Exact full target length equality in original and reversed retrieval order",
+    "Full-context independent dual AI same-foil review before any scoring",
+    "All exclusions retained; no foil or covariate gate relaxation"
+  ],
+  "review_budget": "Census first; freeze coverage-driven review batch before reviewer access; no model-outcome selection",
+  "limits": [
+    "Posthoc exploratory expansion",
+    "Original O3 source candidates have not passed O3 semantic donor review; new lemma-choice review must independently inspect complete source quality",
+    "No binding specificity inference from development comparison"
+  ]
+}

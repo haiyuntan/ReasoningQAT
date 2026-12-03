@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_BEFORE_EXTENSION_CONTENT_REVIEW_AND_FORWARD",
+  "version": "o3-extension-v2",
+  "reason": "Old confirm165 and replicate104 are precision-limited; keep them immutable and do not pool posthoc as original confirm",
+  "source": "Existing expanded_confirm_sealed / expanded_replicate_sealed excluding each original ranked512 candidate groups",
+  "candidate_budgets": {
+    "expanded_confirm_sealed": 1837,
+    "expanded_replicate_sealed": 645
+  },
+  "selection": "All remaining name-exposure/token-eligible groups in capacity audit334036; one existing ranked row per group; no replacements or W2 selection",
+  "primary": "P4 minus P0 full versus authentic length-matched unrelated-control reference sequence-logprob gain; group bootstrap10000 seed1703",
+  "secondary": "Deletion/permutation and name-only sensitivity; other checkpoints exploratory; input-shortening limitation for name-only",
+  "donors": "Original frozen811 dev pool; original order and exact entry/wholeprompt token and field format requirements",
+  "review": "Independent source-only gpt-6-luna/high and gpt-6.1-sol/low; full context and same donor consensus; no Lean certification",
+  "stop_rule": "Review whole frozen eligible-with-donor pool before scoring; batches operational only, no outcome-based stopping; no power guarantee",
+  "report": "New posthoc extension, separately report confirm-extension and replicate-extension with old studies separate; future meta-analysis descriptive only",
+  "limits": [
+    "No guaranteed2800 effective groups; review attrition likely substantial",
+    "No new reserve selection or training",
+    "No change to original evidence or labels; O4 remains structurally support-limited"
+  ]
+}

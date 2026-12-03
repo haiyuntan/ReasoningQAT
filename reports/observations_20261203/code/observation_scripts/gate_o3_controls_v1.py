@@ -1,0 +1,49 @@
+"""Freeze reviewed O3 dev controls and verify all text/token invariants."""
+import hashlib,json,os,socket
+from pathlib import Path
+from extension_rules import entries,state_part
+from prepare_o3_control_packet_v2 import formatting
+ROOT=Path(__file__).resolve().parents[2]
+def main():
+    assert os.environ.get('SLURM_JOB_ID') and not socket.gethostname().startswith('login')
+    source=ROOT/'runs/20261201-195708-493449_o3_control_packet_v2';out=Path(os.environ['REALPROVER_RUN_DIR'])
+    paths=[source/n for n in ['O3_control_review_packet.jsonl','content_review_v1.json','content_review_root_verify_v1.json','content_review_sol61_low_verify_v1.json']]
+    packet=[json.loads(l) for l in paths[0].read_text().splitlines()];maps={r['sample_id']:r for r in packet};assert len(maps)==len(packet)==114
+    first=json.loads(paths[1].read_text());root=json.loads(paths[2].read_text());second=json.loads(paths[3].read_text());assert second['review_complete'] is True and len(second['cases'])==110
+    reviews=first['cases'][:3]+root['cases']+second['cases']
+    # Root initial3 and root verification refer to distinct source positions.
+    assert len(reviews)==114 and {r['sample_id'] for r in reviews}==set(maps)
+    os.environ['USE_TORCH']='0'
+    from transformers import AutoTokenizer
+    tok=AutoTokenizer.from_pretrained(ROOT/'models/REAL-Prover-v1-bf16',local_files_only=True)
+    def encode(text,target):
+        prompt=tok.apply_chat_template([dict(role='user',content=text)],tokenize=False,add_generation_prompt=True);a=tok.encode(prompt,add_special_tokens=False);b=tok.encode(prompt+target,add_special_tokens=False)
+        assert b[:len(a)]==a and len(b)<=4096;return b,b[len(a):]
+    accepted=[];excluded=[]
+    for review in reviews:
+        sid=review['sample_id'];row=maps[sid]
+        if review['decision'] not in ['ELIGIBLE_CONTROL_CANDIDATE','AGREE_ELIGIBLE_PENDING_PROGRAMMATIC_GATE']:
+            excluded.append(dict(sample_id=sid,reason='CONTENT_REVIEW_NOT_ACCEPTED',decision=review['decision']));continue
+        try:
+            assert review.get('full_context_reviewed') is True
+            c=row['control_candidates'][review['chosen_control_index']];assert c['donor_name']==review['chosen_donor'],'Donor index/name mismatch'
+            e=row['target_entry'];text=row['input'];target=row['tactic'];assert text[e['start']:e['end']]==e['raw']
+            assert formatting(e['raw'])==formatting(c['candidate_entry'])
+            replacement=text[:e['start']]+c['candidate_entry']+text[e['end']:];assert replacement==c['Rctrl_input']
+            assert state_part(text)==state_part(replacement)
+            original,tid=encode(text,target);ctrl,ctid=encode(replacement,target);assert tid==ctid and len(original)==len(ctrl)
+            es=entries(text);cs=entries(replacement);assert len(es)==len(cs)==6
+            assert [x['id'] for x in es]==[x['id'] for x in cs]
+            minus=text[:e['start']]+text[e['end']:]
+            perm=text[:es[0]['start']]+''.join(x['raw'] for x in reversed(es))+text[es[-1]['end']:]
+            variants={'Rplus':text,'Rctrl':replacement,'Rminus':minus,'Rperm':perm}
+            for v in variants.values():assert encode(v,target)[1]==tid and state_part(v)==state_part(text)
+            accepted.append(dict(sample_id=sid,group_id=row['group_id'],split='expanded_dev',tactic=target,lemma=e['name'],chosen_donor=c['donor_name'],variants=variants,review_rationale=review['rationale'],quality_warning=review.get('source_quality_warning',review.get('data_quality_warning')),source_kind='natural-derived'))
+        except (AssertionError,KeyError,ValueError,IndexError) as ex:excluded.append(dict(sample_id=sid,reason='PROGRAMMATIC_GATE',detail=str(ex)))
+    assert len({r['group_id'] for r in accepted})==len(accepted)
+    with (out/'o3_controls.jsonl').open('w') as f:
+        for r in accepted:f.write(json.dumps(r,ensure_ascii=False)+'\n')
+    (out/'exclusions.json').write_text(json.dumps(excluded,indent=2))
+    report=dict(status='O3_DEV_REVIEW_AND_PROGRAMMATIC_GATE_COMPLETE_NO_FORWARD',source_cases=114,accepted_groups=len(accepted),excluded=len(excluded),source_hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},data_sha256=hashlib.sha256((out/'o3_controls.jsonl').read_bytes()).hexdigest(),scope='Dev diagnostic only, no confirm claim; AI content judgments not logical-independence proofs; no Lean',variants=['Rplus','Rctrl','Rminus','Rperm'])
+    (out/'protocol.json').write_text(json.dumps(report,indent=2));(ROOT/'runs/latest-o3-controls-gate.json').write_text(json.dumps(dict(run_directory=str(out),job_id=os.environ['SLURM_JOB_ID']),indent=2));print(json.dumps(report),flush=True)
+if __name__=='__main__':main()

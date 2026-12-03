@@ -1,0 +1,23 @@
+{
+  "status": "O3_EXTENSION_V2_PACKETS_READY_NO_FORWARD",
+  "candidate_groups": 2482,
+  "packets": {
+    "expanded_confirm_sealed": {
+      "groups": 1646,
+      "packet": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-093534-848899_o3_extension_v2_preparation/expanded_confirm_sealed/O3_control_review_packet.jsonl",
+      "sha256": "faf7f5ffe49d9d81e9763fbbc96e09f0bece479c0794fcc686973bd6046b7cd8"
+    },
+    "expanded_replicate_sealed": {
+      "groups": 558,
+      "packet": "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-093534-848899_o3_extension_v2_preparation/expanded_replicate_sealed/O3_control_review_packet.jsonl",
+      "sha256": "35dbfc0228ae8a01e1ceb8d420f65aeb42b153e7d118914decbfff366f5f0f69"
+    }
+  },
+  "excluded_no_donor": 278,
+  "source_hashes": {
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261203-092425-847270_o3_o4_remaining_capacity_v1/o3_remaining_candidate_inventory.jsonl": "7b5a34da197a8b32c0112188a8059f709a4a68238a4d92b6eac81fccd6fa33d2",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/expanded_v2/manifests/o3_extension_v2_plan.json": "acbd12f0ed208d97695e4c21eee767e64607c0079f81ac01efe33a18672652fb",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/runs/20261201-192122-095716_expanded_o3_o4_dev_audit_v1/retrieval_dev_candidates.jsonl": "5d95852bf12c993c185f339a581ed8eb19dc30f9e41892170e2e05d219a5f681",
+    "/public_hw/home/ias_qling/tanhy/ResoningQAT/observation_p0_p6/scripts/prepare_o3_extension_v2.py": "614f79080d552e11cc4bf3bdac4c93a192696eb5f8337f442ada72d2d3e5377b"
+  }
+}
